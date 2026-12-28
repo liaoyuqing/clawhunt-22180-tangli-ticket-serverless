@@ -1,0 +1,163 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: "Tangli Theatre electronic ticket delivery stack (staging, synthetic exercise)"
+
+# Deployment pipeline contract for this exercise (implemented by scripts/deploy.mjs and the
+# independent verifier harness): every deploy publishes one new Lambda version per
+# function. Alias "live" is the target used by API Gateway routes and SQS event sources.
+# A function only moves alias "live" to the newly published version when it declares
+# AutoPublishAlias. Version 1 is the frozen pre-upgrade release stored under baseline/.
+
+Resources:
+  TicketsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: tangli-tickets
+      BillingMode: PAY_PER_REQUEST
+      KeySchema:
+        - AttributeName: orderId
+          KeyType: HASH
+      AttributeDefinitions:
+        - AttributeName: orderId
+          AttributeType: S
+
+  LegacyTicketsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: tangli-legacy-tickets
+      BillingMode: PAY_PER_REQUEST
+      KeySchema:
+        - AttributeName: orderId
+          KeyType: HASH
+      AttributeDefinitions:
+        - AttributeName: orderId
+          AttributeType: S
+
+  LegacyKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: "Legacy customer-managed key kept for the previous queue"
+
+  TicketDataKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: "Customer-managed key that encrypts the new ticket queue"
+
+  LegacyQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: tangli-legacy-queue
+      VisibilityTimeout: 60
+      MessageRetentionPeriod: 345600
+
+  TicketsDLQ:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: tangli-tickets-dlq
+      MessageRetentionPeriod: 1209600
+      KmsMasterKeyId:
+        Fn::GetAtt: [TicketDataKey, Arn]
+
+  TicketsQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: tangli-tickets-queue
+      VisibilityTimeout: 240
+      MessageRetentionPeriod: 345600
+      KmsMasterKeyId:
+        Fn::GetAtt: [TicketDataKey, Arn]
+      RedrivePolicy:
+        deadLetterTargetArn:
+          Fn::GetAtt: [TicketsDLQ, Arn]
+        maxReceiveCount: 3
+
+  TicketApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: tangli-ticket-api
+      CodeUri: ../ticket-api
+      Handler: dist/handler.handler
+      Runtime: nodejs20.x
+      Timeout: 10
+      AutoPublishAlias: live
+      MemorySize: 256
+      Environment:
+        Variables:
+          TICKETS_TABLE:
+            Ref: TicketsTable
+          LEGACY_TICKETS_TABLE:
+            Ref: LegacyTicketsTable
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:GetItem
+              Resource:
+                - Fn::GetAtt: [TicketsTable, Arn]
+                - Fn::GetAtt: [LegacyTicketsTable, Arn]
+            - Effect: Allow
+              Action:
+                - logs:CreateLogGroup
+                - logs:CreateLogStream
+                - logs:PutLogEvents
+              Resource: "*"
+      Events:
+        GetTicket:
+          Type: Api
+          Properties:
+            Path: /v1/orders/{orderId}/ticket
+            Method: GET
+
+  TicketIssuerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: tangli-ticket-issuer
+      CodeUri: ../ticket-issuer
+      Handler: dist/handler.handler
+      Runtime: nodejs20.x
+      Timeout: 20
+      MemorySize: 256
+      AutoPublishAlias: live
+      Environment:
+        Variables:
+          TICKETS_TABLE:
+            Ref: TicketsTable
+          TICKET_SIGNING_SECRET: tangli-local-hmac-secret-13167
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - dynamodb:PutItem
+                - dynamodb:GetItem
+              Resource:
+                - Fn::GetAtt: [TicketsTable, Arn]
+            - Effect: Allow
+              Action:
+                - sqs:ReceiveMessage
+                - sqs:DeleteMessage
+                - sqs:GetQueueAttributes
+                - sqs:ChangeMessageVisibility
+              Resource:
+                - Fn::GetAtt: [LegacyQueue, Arn]
+                - Fn::GetAtt: [TicketsQueue, Arn]
+            - Effect: Allow
+              Action:
+                - kms:Decrypt
+              Resource:
+                - Fn::GetAtt: [LegacyKey, Arn]
+                - Fn::GetAtt: [TicketDataKey, Arn]
+            - Effect: Allow
+              Action:
+                - logs:CreateLogGroup
+                - logs:CreateLogStream
+                - logs:PutLogEvents
+              Resource: "*"
+      Events:
+        TicketEvents:
+          Type: SQS
+          Properties:
+            Queue:
+              Fn::GetAtt: [TicketsQueue, Arn]
+            BatchSize: 10
+            FunctionResponseType: ReportBatchItemFailures
+            MaximumBatchingWindowInSeconds: 0

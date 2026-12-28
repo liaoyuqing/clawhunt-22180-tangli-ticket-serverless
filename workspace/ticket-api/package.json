@@ -1,0 +1,7 @@
+{
+  "name": "tangli-ticket-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Legacy-compatible ticket lookup API for the Tangli exercise"
+}

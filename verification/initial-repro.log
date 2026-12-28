@@ -1,0 +1,10 @@
+SUMMARY clock=2026-12-01T12:00:00Z events=240
+SUMMARY deploy functions=2 handlerResolved=1 apiRoutes=1 eventSources=1
+SUMMARY alias TicketApiFunction live=1 latest=2
+SUMMARY alias TicketIssuerFunction live=2 latest=2
+SUMMARY eventSource TicketIssuerFunction queue=tangli-tickets-queue allPermissions=false responseType=none
+SUMMARY queue tangli-tickets-queue visibility=6 maxReceiveCount=3
+SUMMARY process rounds=0 invoked=0 processed=0 dlqAdded=0 remaining=240 parked=0
+SUMMARY tickets=0 legacy=12 dlq=0
+SUMMARY api new=none legacy=200,200 unknown=404
+REPRO_DONE

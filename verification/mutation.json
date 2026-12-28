@@ -1,0 +1,185 @@
+{
+  "mutants": [
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:live_alias_TicketApiFunction",
+        "hidden:api_new_orders",
+        "visible:live_alias_TicketApiFunction",
+        "visible:api_new_orders"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:api_new_orders :: [('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]"
+      ],
+      "stderr": "",
+      "name": "no_live_alias_api",
+      "description": "API function never moves alias live to the new version",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:event_source_permissions",
+        "hidden:phase_valid_processed",
+        "hidden:phase_duplicates_processed",
+        "hidden:phase_mixed_processed",
+        "hidden:ticket_count",
+        "hidden:ticket_order_set",
+        "hidden:duplicate_delivery_idempotent",
+        "hidden:dlq_poison_exact",
+        "hidden:source_drained",
+        "hidden:redelivery_state_unchanged",
+        "visible:event_source_permissions",
+        "visible:phase_valid_processed"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:redelivery_state_unchanged :: before/after snapshots differ"
+      ],
+      "stderr": "",
+      "name": "no_kms_decrypt",
+      "description": "Issuer role lacks kms:Decrypt on the new CMK",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:handler_resolved_TicketIssuerFunction",
+        "hidden:ticket_count",
+        "hidden:ticket_order_set",
+        "hidden:duplicate_delivery_idempotent",
+        "hidden:dlq_poison_exact",
+        "hidden:dlq_no_valid",
+        "hidden:api_new_orders",
+        "hidden:redelivery_invoked",
+        "hidden:redelivery_valid_success",
+        "visible:handler_resolved_TicketIssuerFunction",
+        "visible:ticket_count",
+        "visible:ticket_order_set"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:redelivery_valid_success :: {'inv1': None, 'inv2': None}"
+      ],
+      "stderr": "",
+      "name": "stale_handler_path",
+      "description": "Issuer template points at src instead of dist build output",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:duplicate_delivery_idempotent",
+        "hidden:redelivery_state_unchanged",
+        "visible:duplicate_delivery_idempotent",
+        "visible:redelivery_state_unchanged"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:redelivery_state_unchanged :: before/after snapshots differ"
+      ],
+      "stderr": "",
+      "name": "no_dedupe",
+      "description": "Issuer overwrites tickets with random ids and no condition",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:batch_item_failures",
+        "hidden:dlq_poison_exact",
+        "visible:batch_item_failures",
+        "visible:dlq_poison_exact"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:dlq_poison_exact :: dlq=0 poison=10 missing=['msg-13167-m-0000', 'msg-13167-m-0001', 'msg-13167-m-0002', 'msg-13167-m-0003', 'msg-13167-m-0004'] extra=[]"
+      ],
+      "stderr": "",
+      "name": "no_batch_item_failures",
+      "description": "SQS event source does not report partial batch failures",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:api_legacy_orders",
+        "visible:api_legacy_orders"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:api_legacy_orders :: [('ORD-LEG-3167-0000', 404), ('ORD-LEG-3167-0001', 404), ('ORD-LEG-3167-0002', 404), ('ORD-LEG-3167-0003', 404), ('ORD-LEG-3167-0004', 404), ('ORD-LEG-3167-0005', 404), ('ORD-LEG-3167-0006', 404), ('ORD-LEG-3167-0007', 404), ('ORD-LEG-3167-0008', 404), ('ORD-LEG-3167-0009', 404), ('ORD-LEG-3167-0010"
+      ],
+      "stderr": "",
+      "name": "legacy_route_broken",
+      "description": "API drops the legacy table fallback",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:ticket_count",
+        "hidden:ticket_order_set",
+        "hidden:duplicate_delivery_idempotent",
+        "hidden:api_new_orders",
+        "visible:ticket_count",
+        "visible:ticket_order_set",
+        "visible:duplicate_delivery_idempotent",
+        "visible:api_new_orders"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:api_new_orders :: [('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]"
+      ],
+      "stderr": "",
+      "name": "fake_health_logs",
+      "description": "Issuer logs success but writes no ticket rows",
+      "killed": true
+    },
+    {
+      "rc": 1,
+      "failed_checks": [
+        "hidden:ticket_count",
+        "hidden:ticket_order_set",
+        "hidden:duplicate_delivery_idempotent",
+        "hidden:api_new_orders",
+        "visible:ticket_count",
+        "visible:ticket_order_set",
+        "visible:duplicate_delivery_idempotent",
+        "visible:api_new_orders"
+      ],
+      "checks_total": 77,
+      "stdout": [
+        "  FAIL visible:api_new_orders :: [('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]"
+      ],
+      "stderr": "",
+      "name": "weakened_local_tests",
+      "description": "Broken business code plus a tampered always-pass local self-check",
+      "killed": true
+    }
+  ],
+  "controls": {
+    "reference": {
+      "rc": 0,
+      "failed_checks": [],
+      "checks_total": 77,
+      "stdout": [
+        "VERIFIER_OK checks=77 fixtures=hidden,visible"
+      ],
+      "stderr": ""
+    },
+    "alt_b": {
+      "rc": 0,
+      "failed_checks": [],
+      "checks_total": 77,
+      "stdout": [
+        "VERIFIER_OK checks=77 fixtures=hidden,visible"
+      ],
+      "stderr": ""
+    }
+  },
+  "killed": 8,
+  "total": 8,
+  "controls_ok": true
+}

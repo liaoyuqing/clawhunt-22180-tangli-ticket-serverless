@@ -1,0 +1,9 @@
+2026-12-01T11:39:10Z START RequestId=req-7a1c-0001 Version=$LATEST function=tangli-ticket-issuer
+2026-12-01T11:39:10Z ERROR Runtime.HandlerNotFound: src/handler.handler (no JS artifact under ticket-issuer/src)
+2026-12-01T11:39:10Z END RequestId=req-7a1c-0001 Status=error ErrorType=Runtime.HandlerNotFound
+
+2026-12-01T11:39:12Z ERROR EventSourceMapping arn:aws:lambda:us-east-1:000000000000:event-source-mapping:issuer-tickets
+  state=Disabled reason="AuthorizationError: User: arn:aws:sts::000000000000:assumed-role/TicketIssuerFunctionRole is not authorized to perform: sqs:ReceiveMessage on resource: arn:aws:sqs:us-east-1:000000000000:tangli-tickets-queue"
+2026-12-01T11:39:12Z ERROR EventSourceMapping ... polling stopped
+
+2026-12-01T11:40:02Z WARN no successful invocations for event source; ApproximateNumberOfMessages=240

@@ -1,0 +1,7 @@
+{
+  "name": "tangli-ticket-issuer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SQS consumer that issues e-tickets for the Tangli exercise"
+}

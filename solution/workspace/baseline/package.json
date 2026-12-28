@@ -1,0 +1,6 @@
+{
+  "name": "tangli-baseline",
+  "private": true,
+  "type": "module",
+  "description": "Frozen version-1 Lambda artifacts for the local deployment simulator"
+}

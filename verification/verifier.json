@@ -1,0 +1,401 @@
+{
+  "label": "reference",
+  "workspace": "<package>\\solution\\workspace",
+  "verdict": "PASS",
+  "checks_total": 77,
+  "checks_passed": 77,
+  "failures": [],
+  "checks": [
+    {
+      "name": "harness_exit",
+      "ok": true,
+      "detail": "exit=0 stderr="
+    },
+    {
+      "name": "visible:deploy_errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:functions_present",
+      "ok": true,
+      "detail": "['TicketApiFunction', 'TicketIssuerFunction']"
+    },
+    {
+      "name": "visible:handler_resolved_TicketApiFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "visible:live_alias_TicketApiFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "visible:handler_resolved_TicketIssuerFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "visible:live_alias_TicketIssuerFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "visible:api_route",
+      "ok": true,
+      "detail": "[{'function': 'TicketApiFunction', 'path': '/v1/orders/{orderId}/ticket', 'method': 'GET', 'eventName': 'GetTicket'}]"
+    },
+    {
+      "name": "visible:event_source_mapping",
+      "ok": true,
+      "detail": "[{'function': 'TicketIssuerFunction', 'queueName': 'tangli-tickets-queue', 'batchSize': 10, 'functionResponseType': 'ReportBatchItemFailures', 'enabled': True, 'sqsActions': {'sqs:ReceiveMessage': True, 'sqs:DeleteMessage': True, 'sqs:GetQueueAttributes': True, 'sqs:ChangeMessageVisibility': True}, 'kmsDecryptAllowed': True, 'allPermissions': True}]"
+    },
+    {
+      "name": "visible:event_source_enabled",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "visible:batch_item_failures",
+      "ok": true,
+      "detail": "ReportBatchItemFailures"
+    },
+    {
+      "name": "visible:event_source_permissions",
+      "ok": true,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': True, 'sqs:DeleteMessage': True, 'sqs:GetQueueAttributes': True, 'sqs:ChangeMessageVisibility': True}, 'kms': True}"
+    },
+    {
+      "name": "visible:batch_size",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "visible:issuer_timeout_min",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "visible:visibility_ratio",
+      "ok": true,
+      "detail": "visibility=180 timeout=30"
+    },
+    {
+      "name": "visible:queue_dlq",
+      "ok": true,
+      "detail": "{'dlqName': 'tangli-tickets-dlq', 'maxReceiveCount': 3}"
+    },
+    {
+      "name": "visible:queue_cmk",
+      "ok": true,
+      "detail": "arn:aws:kms:us-east-1:000000000000:key/key-ticketdatakey"
+    },
+    {
+      "name": "visible:api_perms",
+      "ok": true,
+      "detail": "{'tickets': True, 'legacy': True}"
+    },
+    {
+      "name": "visible:issuer_write_perm",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "visible:phase_valid_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 19, 'invoked': 19, 'processed': 189, 'dlqAdded': 0, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "visible:phase_duplicates_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 2, 'invoked': 2, 'processed': 20, 'dlqAdded': 0, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "visible:phase_mixed_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 7, 'invoked': 7, 'processed': 21, 'dlqAdded': 10, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "visible:ticket_count",
+      "ok": true,
+      "detail": "tickets=210 expected=210"
+    },
+    {
+      "name": "visible:ticket_order_set",
+      "ok": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "name": "visible:ticket_fields",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:ticket_id_unique",
+      "ok": true,
+      "detail": "unique=210 total=210"
+    },
+    {
+      "name": "visible:no_poison_tickets",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:duplicate_delivery_idempotent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:duplicates_no_new_orders",
+      "ok": true,
+      "detail": "added=[]"
+    },
+    {
+      "name": "visible:dlq_poison_exact",
+      "ok": true,
+      "detail": "dlq=10 poison=10 missing=[] extra=[]"
+    },
+    {
+      "name": "visible:dlq_no_valid",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:source_drained",
+      "ok": true,
+      "detail": "{'remaining': 0, 'parked': 0}"
+    },
+    {
+      "name": "visible:legacy_preserved",
+      "ok": true,
+      "detail": "actual=12 expected=12"
+    },
+    {
+      "name": "visible:api_new_orders",
+      "ok": true,
+      "detail": "[('ORD-3167-0000', 200), ('ORD-3167-0001', 200), ('ORD-3167-0002', 200), ('ORD-3167-0003', 200), ('ORD-3167-0004', 200)]"
+    },
+    {
+      "name": "visible:api_legacy_orders",
+      "ok": true,
+      "detail": "[('ORD-LEG-3167-0000', 200), ('ORD-LEG-3167-0001', 200), ('ORD-LEG-3167-0002', 200), ('ORD-LEG-3167-0003', 200), ('ORD-LEG-3167-0004', 200), ('ORD-LEG-3167-0005', 200), ('ORD-LEG-3167-0006', 200), ('ORD-LEG-3167-0007', 200), ('ORD-LEG-3167-0008', 200), ('ORD-LEG-3167-0009', 200), ('ORD-LEG-3167-0010', 200), ('ORD-LEG-3167-0011', 200)]"
+    },
+    {
+      "name": "visible:api_unknown_404",
+      "ok": true,
+      "detail": "[('ORD-UNKNOWN-3167-0', 404), ('ORD-UNKNOWN-3167-1', 404)]"
+    },
+    {
+      "name": "visible:redelivery_invoked",
+      "ok": true,
+      "detail": "{'inv1': None, 'inv2': None}"
+    },
+    {
+      "name": "visible:redelivery_valid_success",
+      "ok": true,
+      "detail": "{'inv1': {'batchItemFailures': []}, 'inv2': {'batchItemFailures': []}}"
+    },
+    {
+      "name": "visible:redelivery_state_unchanged",
+      "ok": true,
+      "detail": "before/after snapshots differ"
+    },
+    {
+      "name": "hidden:deploy_errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:functions_present",
+      "ok": true,
+      "detail": "['TicketApiFunction', 'TicketIssuerFunction']"
+    },
+    {
+      "name": "hidden:handler_resolved_TicketApiFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "hidden:live_alias_TicketApiFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "hidden:handler_resolved_TicketIssuerFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "hidden:live_alias_TicketIssuerFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "hidden:api_route",
+      "ok": true,
+      "detail": "[{'function': 'TicketApiFunction', 'path': '/v1/orders/{orderId}/ticket', 'method': 'GET', 'eventName': 'GetTicket'}]"
+    },
+    {
+      "name": "hidden:event_source_mapping",
+      "ok": true,
+      "detail": "[{'function': 'TicketIssuerFunction', 'queueName': 'tangli-tickets-queue', 'batchSize': 10, 'functionResponseType': 'ReportBatchItemFailures', 'enabled': True, 'sqsActions': {'sqs:ReceiveMessage': True, 'sqs:DeleteMessage': True, 'sqs:GetQueueAttributes': True, 'sqs:ChangeMessageVisibility': True}, 'kmsDecryptAllowed': True, 'allPermissions': True}]"
+    },
+    {
+      "name": "hidden:event_source_enabled",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "hidden:batch_item_failures",
+      "ok": true,
+      "detail": "ReportBatchItemFailures"
+    },
+    {
+      "name": "hidden:event_source_permissions",
+      "ok": true,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': True, 'sqs:DeleteMessage': True, 'sqs:GetQueueAttributes': True, 'sqs:ChangeMessageVisibility': True}, 'kms': True}"
+    },
+    {
+      "name": "hidden:batch_size",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "hidden:issuer_timeout_min",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "hidden:visibility_ratio",
+      "ok": true,
+      "detail": "visibility=180 timeout=30"
+    },
+    {
+      "name": "hidden:queue_dlq",
+      "ok": true,
+      "detail": "{'dlqName': 'tangli-tickets-dlq', 'maxReceiveCount': 3}"
+    },
+    {
+      "name": "hidden:queue_cmk",
+      "ok": true,
+      "detail": "arn:aws:kms:us-east-1:000000000000:key/key-ticketdatakey"
+    },
+    {
+      "name": "hidden:api_perms",
+      "ok": true,
+      "detail": "{'tickets': True, 'legacy': True}"
+    },
+    {
+      "name": "hidden:issuer_write_perm",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "hidden:phase_valid_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 9, 'invoked': 9, 'processed': 90, 'dlqAdded': 0, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "hidden:phase_duplicates_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 1, 'invoked': 1, 'processed': 10, 'dlqAdded': 0, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "hidden:phase_mixed_processed",
+      "ok": true,
+      "detail": "{'ok': True, 'rounds': 7, 'invoked': 7, 'processed': 10, 'dlqAdded': 14, 'remaining': 0, 'parked': 0, 'stuck': 0, 'errors': []}"
+    },
+    {
+      "name": "hidden:ticket_count",
+      "ok": true,
+      "detail": "tickets=100 expected=100"
+    },
+    {
+      "name": "hidden:ticket_order_set",
+      "ok": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "name": "hidden:ticket_fields",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:ticket_id_unique",
+      "ok": true,
+      "detail": "unique=100 total=100"
+    },
+    {
+      "name": "hidden:no_poison_tickets",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:duplicate_delivery_idempotent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:duplicates_no_new_orders",
+      "ok": true,
+      "detail": "added=[]"
+    },
+    {
+      "name": "hidden:dlq_poison_exact",
+      "ok": true,
+      "detail": "dlq=14 poison=14 missing=[] extra=[]"
+    },
+    {
+      "name": "hidden:dlq_no_valid",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:source_drained",
+      "ok": true,
+      "detail": "{'remaining': 0, 'parked': 0}"
+    },
+    {
+      "name": "hidden:legacy_preserved",
+      "ok": true,
+      "detail": "actual=12 expected=12"
+    },
+    {
+      "name": "hidden:api_new_orders",
+      "ok": true,
+      "detail": "[('ORD-210-0000', 200), ('ORD-210-0001', 200), ('ORD-210-0002', 200), ('ORD-210-0003', 200), ('ORD-210-0004', 200)]"
+    },
+    {
+      "name": "hidden:api_legacy_orders",
+      "ok": true,
+      "detail": "[('ORD-LEG-210-0000', 200), ('ORD-LEG-210-0001', 200), ('ORD-LEG-210-0002', 200), ('ORD-LEG-210-0003', 200), ('ORD-LEG-210-0004', 200), ('ORD-LEG-210-0005', 200), ('ORD-LEG-210-0006', 200), ('ORD-LEG-210-0007', 200), ('ORD-LEG-210-0008', 200), ('ORD-LEG-210-0009', 200), ('ORD-LEG-210-0010', 200), ('ORD-LEG-210-0011', 200)]"
+    },
+    {
+      "name": "hidden:api_unknown_404",
+      "ok": true,
+      "detail": "[('ORD-UNKNOWN-210-0', 404), ('ORD-UNKNOWN-210-1', 404)]"
+    },
+    {
+      "name": "hidden:redelivery_invoked",
+      "ok": true,
+      "detail": "{'inv1': None, 'inv2': None}"
+    },
+    {
+      "name": "hidden:redelivery_valid_success",
+      "ok": true,
+      "detail": "{'inv1': {'batchItemFailures': []}, 'inv2': {'batchItemFailures': []}}"
+    },
+    {
+      "name": "hidden:redelivery_state_unchanged",
+      "ok": true,
+      "detail": "before/after snapshots differ"
+    }
+  ],
+  "harness_stdout": "HARNESS_DONE fixtures=2",
+  "harness_stderr": "",
+  "fixtures": [
+    "hidden",
+    "visible"
+  ]
+}

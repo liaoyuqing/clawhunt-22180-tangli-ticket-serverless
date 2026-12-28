@@ -1,0 +1,20 @@
+$ node scripts/build.mjs
+BUILT ticket-api -> ticket-api\dist
+BUILT ticket-issuer -> ticket-issuer\dist
+BUILD_OK ticket-api ticket-issuer
+EXIT=0
+$ node scripts/reproduce.mjs
+SUMMARY clock=2026-12-01T12:00:00Z events=240
+SUMMARY deploy functions=2 handlerResolved=2 apiRoutes=1 eventSources=1
+SUMMARY alias TicketApiFunction live=2 latest=2
+SUMMARY alias TicketIssuerFunction live=2 latest=2
+SUMMARY eventSource TicketIssuerFunction queue=tangli-tickets-queue allPermissions=true responseType=ReportBatchItemFailures
+SUMMARY queue tangli-tickets-queue visibility=180 maxReceiveCount=3
+SUMMARY process rounds=26 invoked=26 processed=230 dlqAdded=10 remaining=0 parked=0
+SUMMARY tickets=210 legacy=12 dlq=10
+SUMMARY api new=200,200,200 legacy=200,200 unknown=404
+REPRO_DONE
+EXIT=0
+$ python verifier/run_verifier.py --workspace <clean-clone> --label clean-clone --json verification/verifier-clean.json
+VERIFIER_OK checks=77 fixtures=visible,hidden
+EXIT=0

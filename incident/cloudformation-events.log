@@ -1,0 +1,15 @@
+2026-12-01T11:38:02Z UPDATE_IN_PROGRESS  STACK tangli-staging  (sam-style local template)
+2026-12-01T11:38:03Z UPDATE_IN_PROGRESS  TicketsDLQ
+2026-12-01T11:38:05Z UPDATE_COMPLETE   TicketsDLQ
+2026-12-01T11:38:06Z UPDATE_IN_PROGRESS  TicketsQueue
+2026-12-01T11:38:09Z UPDATE_COMPLETE   TicketsQueue
+2026-12-01T11:38:10Z UPDATE_IN_PROGRESS  TicketDataKey
+2026-12-01T11:38:13Z UPDATE_COMPLETE   TicketDataKey
+2026-12-01T11:38:14Z UPDATE_IN_PROGRESS  TicketApiFunction
+2026-12-01T11:38:21Z UPDATE_COMPLETE   TicketApiFunction
+2026-12-01T11:38:22Z UPDATE_IN_PROGRESS  TicketIssuerFunction
+2026-12-01T11:38:30Z UPDATE_COMPLETE   TicketIssuerFunction
+2026-12-01T11:38:31Z UPDATE_COMPLETE   tangli-staging
+
+# Deployment reports success (no deploy-time validation of handler path or event-source role).
+# Event source mappings created/updated by this deploy are reported as Disabled afterwards.

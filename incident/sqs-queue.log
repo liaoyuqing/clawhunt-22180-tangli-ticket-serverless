@@ -1,0 +1,11 @@
+2026-12-01T11:41:00Z queue=tangli-tickets-queue attributes visibilityTimeout=6 receiveMessageWaitTimeSeconds=0
+  ApproximateNumberOfMessages=240 ApproximateNumberOfMessagesNotVisible=0 ApproximateNumberOfMessagesDelayed=0
+  redrivePolicy={"deadLetterTargetArn":"arn:aws:sqs:us-east-1:000000000000:tangli-tickets-dlq","maxReceiveCount":3}
+2026-12-01T11:41:00Z queue=tangli-tickets-dlq ApproximateNumberOfMessages=0
+2026-12-01T11:41:00Z eventSource=tangli-ticket-issuer state=Disabled
+2026-12-01T11:45:00Z queue=tangli-tickets-queue ApproximateNumberOfMessages=240 (unchanged)
+2026-12-01T11:45:00Z queue=tangli-tickets-dlq ApproximateNumberOfMessages=0
+
+# Operators also noticed that the issuer function timeout is 30s while the queue
+# visibility timeout is only 6s: if the consumer is ever enabled, slow invocations
+# will be redelivered while still running. This was noted in the release checklist.

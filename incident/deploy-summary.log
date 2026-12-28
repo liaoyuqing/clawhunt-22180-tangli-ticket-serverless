@@ -1,0 +1,9 @@
+2026-12-01T11:38:32Z deployment summary (synthetic)
+function tangli-ticket-api     published_version=2 alias=live alias_target=1 handler=dist/handler.handler
+function tangli-ticket-issuer  published_version=2 alias=live alias_target=2 handler=src/handler.handler
+event_source   tangli-ticket-issuer -> arn:aws:sqs:us-east-1:000000000000:tangli-tickets-queue
+               batchSize=10 functionResponseType=<not set> state=Disabled
+queue          tangli-tickets-queue visibilityTimeout=6 messageRetentionPeriod=345600 kmsMasterKeyId=arn:aws:kms:us-east-1:000000000000:key/key-ticketdatakey
+queue          tangli-tickets-dlq   messageRetentionPeriod=1209600
+redrive        tangli-tickets-queue -> tangli-tickets-dlq maxReceiveCount=3
+note           CloudFormation update finished successfully even though the new issuer artifact path is wrong.

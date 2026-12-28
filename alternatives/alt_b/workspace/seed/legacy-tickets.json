@@ -1,0 +1,122 @@
+[
+  {
+    "orderId": "ORD-LEG-3167-0000",
+    "ticketId": "LEG-3167-0000",
+    "eventId": "EVT-3167-00",
+    "eventName": "梨花渡",
+    "seat": "D-10",
+    "priceCents": 18000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0001",
+    "ticketId": "LEG-3167-0001",
+    "eventId": "EVT-3167-01",
+    "eventName": "长夜灯",
+    "seat": "E-11",
+    "priceCents": 28000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0002",
+    "ticketId": "LEG-3167-0002",
+    "eventId": "EVT-3167-02",
+    "eventName": "雪落长安",
+    "seat": "F-12",
+    "priceCents": 38000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0003",
+    "ticketId": "LEG-3167-0003",
+    "eventId": "EVT-3167-03",
+    "eventName": "南墙",
+    "seat": "G-13",
+    "priceCents": 48000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0004",
+    "ticketId": "LEG-3167-0004",
+    "eventId": "EVT-3167-04",
+    "eventName": "渡口",
+    "seat": "H-14",
+    "priceCents": 58000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0005",
+    "ticketId": "LEG-3167-0005",
+    "eventId": "EVT-3167-05",
+    "eventName": "旧时月",
+    "seat": "A-15",
+    "priceCents": 18000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0006",
+    "ticketId": "LEG-3167-0006",
+    "eventId": "EVT-3167-00",
+    "eventName": "梨花渡",
+    "seat": "B-16",
+    "priceCents": 28000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0007",
+    "ticketId": "LEG-3167-0007",
+    "eventId": "EVT-3167-01",
+    "eventName": "长夜灯",
+    "seat": "C-17",
+    "priceCents": 38000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0008",
+    "ticketId": "LEG-3167-0008",
+    "eventId": "EVT-3167-02",
+    "eventName": "雪落长安",
+    "seat": "D-18",
+    "priceCents": 48000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0009",
+    "ticketId": "LEG-3167-0009",
+    "eventId": "EVT-3167-03",
+    "eventName": "南墙",
+    "seat": "E-19",
+    "priceCents": 58000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0010",
+    "ticketId": "LEG-3167-0010",
+    "eventId": "EVT-3167-04",
+    "eventName": "渡口",
+    "seat": "F-20",
+    "priceCents": 18000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  },
+  {
+    "orderId": "ORD-LEG-3167-0011",
+    "ticketId": "LEG-3167-0011",
+    "eventId": "EVT-3167-05",
+    "eventName": "旧时月",
+    "seat": "G-21",
+    "priceCents": 28000,
+    "issuedAt": "2026-10-15T10:00:00.000Z",
+    "schemaVersion": "1"
+  }
+]

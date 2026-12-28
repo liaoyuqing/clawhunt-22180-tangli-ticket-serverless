@@ -1,0 +1,13 @@
+{
+  "generator": "tools/gen_orders.py",
+  "seed": 13167,
+  "clock": "2026-12-01T12:00:00Z",
+  "signingSecret": "tangli-local-hmac-secret-13167",
+  "events": 240,
+  "validUnique": 210,
+  "duplicates": 20,
+  "missingFields": 6,
+  "expired": 4,
+  "legacyTickets": 12,
+  "note": "All data is synthetic; signingSecret is a local test value and not a real credential."
+}

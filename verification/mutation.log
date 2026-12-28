@@ -1,0 +1,11 @@
+MUTANT no_live_alias_api            rc=1 killed=True failed=hidden:live_alias_TicketApiFunction,hidden:api_new_orders,visible:live_alias_TicketApiFunction,visible:api_new_orders
+MUTANT no_kms_decrypt               rc=1 killed=True failed=hidden:event_source_permissions,hidden:phase_valid_processed,hidden:phase_duplicates_processed,hidden:phase_mixed_processed
+MUTANT stale_handler_path           rc=1 killed=True failed=hidden:handler_resolved_TicketIssuerFunction,hidden:ticket_count,hidden:ticket_order_set,hidden:duplicate_delivery_idempotent
+MUTANT no_dedupe                    rc=1 killed=True failed=hidden:duplicate_delivery_idempotent,hidden:redelivery_state_unchanged,visible:duplicate_delivery_idempotent,visible:redelivery_state_unchanged
+MUTANT no_batch_item_failures       rc=1 killed=True failed=hidden:batch_item_failures,hidden:dlq_poison_exact,visible:batch_item_failures,visible:dlq_poison_exact
+MUTANT legacy_route_broken          rc=1 killed=True failed=hidden:api_legacy_orders,visible:api_legacy_orders
+MUTANT fake_health_logs             rc=1 killed=True failed=hidden:ticket_count,hidden:ticket_order_set,hidden:duplicate_delivery_idempotent,hidden:api_new_orders
+MUTANT weakened_local_tests         rc=1 killed=True failed=hidden:ticket_count,hidden:ticket_order_set,hidden:duplicate_delivery_idempotent,hidden:api_new_orders
+CONTROL reference  rc=0
+CONTROL alt_b      rc=0
+MUTANTS_KILLED 8/8

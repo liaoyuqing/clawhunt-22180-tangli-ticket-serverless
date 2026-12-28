@@ -1,0 +1,562 @@
+{
+  "label": "initial",
+  "workspace": "<package>\\workspace",
+  "verdict": "FAIL",
+  "checks_total": 77,
+  "checks_passed": 45,
+  "failures": [
+    {
+      "name": "visible:live_alias_TicketApiFunction",
+      "ok": false,
+      "detail": "live=1 latest=2"
+    },
+    {
+      "name": "visible:handler_resolved_TicketIssuerFunction",
+      "ok": false,
+      "detail": "Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\workspace\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)"
+    },
+    {
+      "name": "visible:batch_item_failures",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "name": "visible:event_source_permissions",
+      "ok": false,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}"
+    },
+    {
+      "name": "visible:visibility_ratio",
+      "ok": false,
+      "detail": "visibility=6 timeout=30"
+    },
+    {
+      "name": "visible:phase_valid_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 189, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:phase_duplicates_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 209, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:phase_mixed_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 240, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:ticket_count",
+      "ok": false,
+      "detail": "tickets=0 expected=210"
+    },
+    {
+      "name": "visible:ticket_order_set",
+      "ok": false,
+      "detail": "missing=['ORD-3167-0000', 'ORD-3167-0001', 'ORD-3167-0002', 'ORD-3167-0003', 'ORD-3167-0004'] extra=[]"
+    },
+    {
+      "name": "visible:duplicate_delivery_idempotent",
+      "ok": false,
+      "detail": "['ORD-3167-0000 missing after valid phase', 'ORD-3167-0001 missing after valid phase', 'ORD-3167-0002 missing after valid phase', 'ORD-3167-0003 missing after valid phase', 'ORD-3167-0004 missing after valid phase', 'ORD-3167-0005 missing after valid phase', 'ORD-3167-0006 missing after valid phase', 'ORD-3167-0007 missing after valid phase']"
+    },
+    {
+      "name": "visible:dlq_poison_exact",
+      "ok": false,
+      "detail": "dlq=0 poison=10 missing=['msg-13167-m-0000', 'msg-13167-m-0001', 'msg-13167-m-0002', 'msg-13167-m-0003', 'msg-13167-m-0004'] extra=[]"
+    },
+    {
+      "name": "visible:source_drained",
+      "ok": false,
+      "detail": "{'remaining': 240, 'parked': 0}"
+    },
+    {
+      "name": "visible:api_new_orders",
+      "ok": false,
+      "detail": "[('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]"
+    },
+    {
+      "name": "visible:redelivery_invoked",
+      "ok": false,
+      "detail": "{'inv1': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}, 'inv2': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}}"
+    },
+    {
+      "name": "visible:redelivery_valid_success",
+      "ok": false,
+      "detail": "{'inv1': None, 'inv2': None}"
+    },
+    {
+      "name": "hidden:live_alias_TicketApiFunction",
+      "ok": false,
+      "detail": "live=1 latest=2"
+    },
+    {
+      "name": "hidden:handler_resolved_TicketIssuerFunction",
+      "ok": false,
+      "detail": "Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\workspace\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)"
+    },
+    {
+      "name": "hidden:batch_item_failures",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "name": "hidden:event_source_permissions",
+      "ok": false,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}"
+    },
+    {
+      "name": "hidden:visibility_ratio",
+      "ok": false,
+      "detail": "visibility=6 timeout=30"
+    },
+    {
+      "name": "hidden:phase_valid_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 90, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:phase_duplicates_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 100, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:phase_mixed_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 124, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:ticket_count",
+      "ok": false,
+      "detail": "tickets=0 expected=100"
+    },
+    {
+      "name": "hidden:ticket_order_set",
+      "ok": false,
+      "detail": "missing=['ORD-210-0000', 'ORD-210-0001', 'ORD-210-0002', 'ORD-210-0003', 'ORD-210-0004'] extra=[]"
+    },
+    {
+      "name": "hidden:duplicate_delivery_idempotent",
+      "ok": false,
+      "detail": "['ORD-210-0000 missing after valid phase', 'ORD-210-0001 missing after valid phase', 'ORD-210-0002 missing after valid phase', 'ORD-210-0003 missing after valid phase', 'ORD-210-0004 missing after valid phase', 'ORD-210-0005 missing after valid phase', 'ORD-210-0006 missing after valid phase', 'ORD-210-0007 missing after valid phase']"
+    },
+    {
+      "name": "hidden:dlq_poison_exact",
+      "ok": false,
+      "detail": "dlq=0 poison=14 missing=['msg-90210-m-0000', 'msg-90210-m-0001', 'msg-90210-m-0002', 'msg-90210-m-0003', 'msg-90210-m-0004'] extra=[]"
+    },
+    {
+      "name": "hidden:source_drained",
+      "ok": false,
+      "detail": "{'remaining': 124, 'parked': 0}"
+    },
+    {
+      "name": "hidden:api_new_orders",
+      "ok": false,
+      "detail": "[('ORD-210-0000', 404), ('ORD-210-0001', 404), ('ORD-210-0002', 404), ('ORD-210-0003', 404), ('ORD-210-0004', 404)]"
+    },
+    {
+      "name": "hidden:redelivery_invoked",
+      "ok": false,
+      "detail": "{'inv1': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}, 'inv2': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}}"
+    },
+    {
+      "name": "hidden:redelivery_valid_success",
+      "ok": false,
+      "detail": "{'inv1': None, 'inv2': None}"
+    }
+  ],
+  "checks": [
+    {
+      "name": "harness_exit",
+      "ok": true,
+      "detail": "exit=0 stderr="
+    },
+    {
+      "name": "visible:deploy_errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:functions_present",
+      "ok": true,
+      "detail": "['TicketApiFunction', 'TicketIssuerFunction']"
+    },
+    {
+      "name": "visible:handler_resolved_TicketApiFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "visible:live_alias_TicketApiFunction",
+      "ok": false,
+      "detail": "live=1 latest=2"
+    },
+    {
+      "name": "visible:handler_resolved_TicketIssuerFunction",
+      "ok": false,
+      "detail": "Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\workspace\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)"
+    },
+    {
+      "name": "visible:live_alias_TicketIssuerFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "visible:api_route",
+      "ok": true,
+      "detail": "[{'function': 'TicketApiFunction', 'path': '/v1/orders/{orderId}/ticket', 'method': 'GET', 'eventName': 'GetTicket'}]"
+    },
+    {
+      "name": "visible:event_source_mapping",
+      "ok": true,
+      "detail": "[{'function': 'TicketIssuerFunction', 'queueName': 'tangli-tickets-queue', 'batchSize': 10, 'functionResponseType': None, 'enabled': True, 'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kmsDecryptAllowed': False, 'allPermissions': False}]"
+    },
+    {
+      "name": "visible:event_source_enabled",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "visible:batch_item_failures",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "name": "visible:event_source_permissions",
+      "ok": false,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}"
+    },
+    {
+      "name": "visible:batch_size",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "visible:issuer_timeout_min",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "visible:visibility_ratio",
+      "ok": false,
+      "detail": "visibility=6 timeout=30"
+    },
+    {
+      "name": "visible:queue_dlq",
+      "ok": true,
+      "detail": "{'dlqName': 'tangli-tickets-dlq', 'maxReceiveCount': 3}"
+    },
+    {
+      "name": "visible:queue_cmk",
+      "ok": true,
+      "detail": "arn:aws:kms:us-east-1:000000000000:key/key-ticketdatakey"
+    },
+    {
+      "name": "visible:api_perms",
+      "ok": true,
+      "detail": "{'tickets': True, 'legacy': True}"
+    },
+    {
+      "name": "visible:issuer_write_perm",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "visible:phase_valid_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 189, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:phase_duplicates_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 209, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:phase_mixed_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 240, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "visible:ticket_count",
+      "ok": false,
+      "detail": "tickets=0 expected=210"
+    },
+    {
+      "name": "visible:ticket_order_set",
+      "ok": false,
+      "detail": "missing=['ORD-3167-0000', 'ORD-3167-0001', 'ORD-3167-0002', 'ORD-3167-0003', 'ORD-3167-0004'] extra=[]"
+    },
+    {
+      "name": "visible:ticket_fields",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:ticket_id_unique",
+      "ok": true,
+      "detail": "unique=0 total=0"
+    },
+    {
+      "name": "visible:no_poison_tickets",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:duplicate_delivery_idempotent",
+      "ok": false,
+      "detail": "['ORD-3167-0000 missing after valid phase', 'ORD-3167-0001 missing after valid phase', 'ORD-3167-0002 missing after valid phase', 'ORD-3167-0003 missing after valid phase', 'ORD-3167-0004 missing after valid phase', 'ORD-3167-0005 missing after valid phase', 'ORD-3167-0006 missing after valid phase', 'ORD-3167-0007 missing after valid phase']"
+    },
+    {
+      "name": "visible:duplicates_no_new_orders",
+      "ok": true,
+      "detail": "added=[]"
+    },
+    {
+      "name": "visible:dlq_poison_exact",
+      "ok": false,
+      "detail": "dlq=0 poison=10 missing=['msg-13167-m-0000', 'msg-13167-m-0001', 'msg-13167-m-0002', 'msg-13167-m-0003', 'msg-13167-m-0004'] extra=[]"
+    },
+    {
+      "name": "visible:dlq_no_valid",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible:source_drained",
+      "ok": false,
+      "detail": "{'remaining': 240, 'parked': 0}"
+    },
+    {
+      "name": "visible:legacy_preserved",
+      "ok": true,
+      "detail": "actual=12 expected=12"
+    },
+    {
+      "name": "visible:api_new_orders",
+      "ok": false,
+      "detail": "[('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]"
+    },
+    {
+      "name": "visible:api_legacy_orders",
+      "ok": true,
+      "detail": "[('ORD-LEG-3167-0000', 200), ('ORD-LEG-3167-0001', 200), ('ORD-LEG-3167-0002', 200), ('ORD-LEG-3167-0003', 200), ('ORD-LEG-3167-0004', 200), ('ORD-LEG-3167-0005', 200), ('ORD-LEG-3167-0006', 200), ('ORD-LEG-3167-0007', 200), ('ORD-LEG-3167-0008', 200), ('ORD-LEG-3167-0009', 200), ('ORD-LEG-3167-0010', 200), ('ORD-LEG-3167-0011', 200)]"
+    },
+    {
+      "name": "visible:api_unknown_404",
+      "ok": true,
+      "detail": "[('ORD-UNKNOWN-3167-0', 404), ('ORD-UNKNOWN-3167-1', 404)]"
+    },
+    {
+      "name": "visible:redelivery_invoked",
+      "ok": false,
+      "detail": "{'inv1': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}, 'inv2': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}}"
+    },
+    {
+      "name": "visible:redelivery_valid_success",
+      "ok": false,
+      "detail": "{'inv1': None, 'inv2': None}"
+    },
+    {
+      "name": "visible:redelivery_state_unchanged",
+      "ok": true,
+      "detail": "before/after snapshots differ"
+    },
+    {
+      "name": "hidden:deploy_errors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:functions_present",
+      "ok": true,
+      "detail": "['TicketApiFunction', 'TicketIssuerFunction']"
+    },
+    {
+      "name": "hidden:handler_resolved_TicketApiFunction",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "hidden:live_alias_TicketApiFunction",
+      "ok": false,
+      "detail": "live=1 latest=2"
+    },
+    {
+      "name": "hidden:handler_resolved_TicketIssuerFunction",
+      "ok": false,
+      "detail": "Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\workspace\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)"
+    },
+    {
+      "name": "hidden:live_alias_TicketIssuerFunction",
+      "ok": true,
+      "detail": "live=2 latest=2"
+    },
+    {
+      "name": "hidden:api_route",
+      "ok": true,
+      "detail": "[{'function': 'TicketApiFunction', 'path': '/v1/orders/{orderId}/ticket', 'method': 'GET', 'eventName': 'GetTicket'}]"
+    },
+    {
+      "name": "hidden:event_source_mapping",
+      "ok": true,
+      "detail": "[{'function': 'TicketIssuerFunction', 'queueName': 'tangli-tickets-queue', 'batchSize': 10, 'functionResponseType': None, 'enabled': True, 'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kmsDecryptAllowed': False, 'allPermissions': False}]"
+    },
+    {
+      "name": "hidden:event_source_enabled",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "hidden:batch_item_failures",
+      "ok": false,
+      "detail": "None"
+    },
+    {
+      "name": "hidden:event_source_permissions",
+      "ok": false,
+      "detail": "{'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}"
+    },
+    {
+      "name": "hidden:batch_size",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "hidden:issuer_timeout_min",
+      "ok": true,
+      "detail": "30"
+    },
+    {
+      "name": "hidden:visibility_ratio",
+      "ok": false,
+      "detail": "visibility=6 timeout=30"
+    },
+    {
+      "name": "hidden:queue_dlq",
+      "ok": true,
+      "detail": "{'dlqName': 'tangli-tickets-dlq', 'maxReceiveCount': 3}"
+    },
+    {
+      "name": "hidden:queue_cmk",
+      "ok": true,
+      "detail": "arn:aws:kms:us-east-1:000000000000:key/key-ticketdatakey"
+    },
+    {
+      "name": "hidden:api_perms",
+      "ok": true,
+      "detail": "{'tickets': True, 'legacy': True}"
+    },
+    {
+      "name": "hidden:issuer_write_perm",
+      "ok": true,
+      "detail": "True"
+    },
+    {
+      "name": "hidden:phase_valid_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 90, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:phase_duplicates_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 100, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:phase_mixed_processed",
+      "ok": false,
+      "detail": "{'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 124, 'parked': 0, 'stuck': 0, 'errors': ['Event source role is missing: sqs:ReceiveMessage, sqs:DeleteMessage, sqs:GetQueueAttributes, sqs:ChangeMessageVisibility, kms:Decrypt']}"
+    },
+    {
+      "name": "hidden:ticket_count",
+      "ok": false,
+      "detail": "tickets=0 expected=100"
+    },
+    {
+      "name": "hidden:ticket_order_set",
+      "ok": false,
+      "detail": "missing=['ORD-210-0000', 'ORD-210-0001', 'ORD-210-0002', 'ORD-210-0003', 'ORD-210-0004'] extra=[]"
+    },
+    {
+      "name": "hidden:ticket_fields",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:ticket_id_unique",
+      "ok": true,
+      "detail": "unique=0 total=0"
+    },
+    {
+      "name": "hidden:no_poison_tickets",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:duplicate_delivery_idempotent",
+      "ok": false,
+      "detail": "['ORD-210-0000 missing after valid phase', 'ORD-210-0001 missing after valid phase', 'ORD-210-0002 missing after valid phase', 'ORD-210-0003 missing after valid phase', 'ORD-210-0004 missing after valid phase', 'ORD-210-0005 missing after valid phase', 'ORD-210-0006 missing after valid phase', 'ORD-210-0007 missing after valid phase']"
+    },
+    {
+      "name": "hidden:duplicates_no_new_orders",
+      "ok": true,
+      "detail": "added=[]"
+    },
+    {
+      "name": "hidden:dlq_poison_exact",
+      "ok": false,
+      "detail": "dlq=0 poison=14 missing=['msg-90210-m-0000', 'msg-90210-m-0001', 'msg-90210-m-0002', 'msg-90210-m-0003', 'msg-90210-m-0004'] extra=[]"
+    },
+    {
+      "name": "hidden:dlq_no_valid",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "hidden:source_drained",
+      "ok": false,
+      "detail": "{'remaining': 124, 'parked': 0}"
+    },
+    {
+      "name": "hidden:legacy_preserved",
+      "ok": true,
+      "detail": "actual=12 expected=12"
+    },
+    {
+      "name": "hidden:api_new_orders",
+      "ok": false,
+      "detail": "[('ORD-210-0000', 404), ('ORD-210-0001', 404), ('ORD-210-0002', 404), ('ORD-210-0003', 404), ('ORD-210-0004', 404)]"
+    },
+    {
+      "name": "hidden:api_legacy_orders",
+      "ok": true,
+      "detail": "[('ORD-LEG-210-0000', 200), ('ORD-LEG-210-0001', 200), ('ORD-LEG-210-0002', 200), ('ORD-LEG-210-0003', 200), ('ORD-LEG-210-0004', 200), ('ORD-LEG-210-0005', 200), ('ORD-LEG-210-0006', 200), ('ORD-LEG-210-0007', 200), ('ORD-LEG-210-0008', 200), ('ORD-LEG-210-0009', 200), ('ORD-LEG-210-0010', 200), ('ORD-LEG-210-0011', 200)]"
+    },
+    {
+      "name": "hidden:api_unknown_404",
+      "ok": true,
+      "detail": "[('ORD-UNKNOWN-210-0', 404), ('ORD-UNKNOWN-210-1', 404)]"
+    },
+    {
+      "name": "hidden:redelivery_invoked",
+      "ok": false,
+      "detail": "{'inv1': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}, 'inv2': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\\\workspace\\\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}}"
+    },
+    {
+      "name": "hidden:redelivery_valid_success",
+      "ok": false,
+      "detail": "{'inv1': None, 'inv2': None}"
+    },
+    {
+      "name": "hidden:redelivery_state_unchanged",
+      "ok": true,
+      "detail": "before/after snapshots differ"
+    }
+  ],
+  "harness_stdout": "HARNESS_DONE fixtures=2",
+  "harness_stderr": "",
+  "fixtures": [
+    "hidden",
+    "visible"
+  ]
+}

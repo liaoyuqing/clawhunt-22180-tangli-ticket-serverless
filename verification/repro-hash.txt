@@ -1,0 +1,3 @@
+repro-1.log sha256=b2de67c3c082eba27326e57ba28d450257a936ae7bea6a36b0e9715b23d04fc0
+repro-2.log sha256=b2de67c3c082eba27326e57ba28d450257a936ae7bea6a36b0e9715b23d04fc0
+REPRODUCIBLE identical=true

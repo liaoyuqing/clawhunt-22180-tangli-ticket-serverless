@@ -1,0 +1,17 @@
+﻿{
+  "name": "tangli-ticket-serverless-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Initial workspace for the Tangli Theatre serverless deployment troubleshooting task",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node --disable-warning=ExperimentalWarning scripts/build.mjs",
+    "reproduce": "node scripts/reproduce.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "seed": "node scripts/seed.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}

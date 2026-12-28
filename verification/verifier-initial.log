@@ -1,0 +1,26 @@
+VERIFIER_FAIL failed=32 checks=77
+  FAIL visible:live_alias_TicketApiFunction :: live=1 latest=2
+  FAIL visible:handler_resolved_TicketIssuerFunction :: Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\workspace\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)
+  FAIL visible:batch_item_failures :: None
+  FAIL visible:event_source_permissions :: {'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}
+  FAIL visible:visibility_ratio :: visibility=6 timeout=30
+  FAIL visible:phase_valid_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 189, 'parked': 0, 'stuck': 0, 'errors': ['Event sour
+  FAIL visible:phase_duplicates_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 209, 'parked': 0, 'stuck': 0, 'errors': ['Event sour
+  FAIL visible:phase_mixed_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 240, 'parked': 0, 'stuck': 0, 'errors': ['Event sour
+  FAIL visible:ticket_count :: tickets=0 expected=210
+  FAIL visible:ticket_order_set :: missing=['ORD-3167-0000', 'ORD-3167-0001', 'ORD-3167-0002', 'ORD-3167-0003', 'ORD-3167-0004'] extra=[]
+  FAIL visible:duplicate_delivery_idempotent :: ['ORD-3167-0000 missing after valid phase', 'ORD-3167-0001 missing after valid phase', 'ORD-3167-0002 missing after valid phase', 'ORD-3167-0003 missing after valid phase', 'ORD-3167-0004 missing after valid phase', 'ORD-3167-0005 missing after valid phase', 'ORD-3167-0006 missing after valid phase'
+  FAIL visible:dlq_poison_exact :: dlq=0 poison=10 missing=['msg-13167-m-0000', 'msg-13167-m-0001', 'msg-13167-m-0002', 'msg-13167-m-0003', 'msg-13167-m-0004'] extra=[]
+  FAIL visible:source_drained :: {'remaining': 240, 'parked': 0}
+  FAIL visible:api_new_orders :: [('ORD-3167-0000', 404), ('ORD-3167-0001', 404), ('ORD-3167-0002', 404), ('ORD-3167-0003', 404), ('ORD-3167-0004', 404)]
+  FAIL visible:redelivery_invoked :: {'inv1': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\\workspace\\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)'}, 'inv2': {'name': 'Runtime.HandlerNotFound', 'message': 'Runtime.HandlerNotFound
+  FAIL visible:redelivery_valid_success :: {'inv1': None, 'inv2': None}
+  FAIL hidden:live_alias_TicketApiFunction :: live=1 latest=2
+  FAIL hidden:handler_resolved_TicketIssuerFunction :: Runtime.HandlerNotFound: src/handler.handler (no JS artifact under <tmp>\workspace\ticket-issuer; looked for src/handler.js, src/handler.mjs, src/handler.cjs)
+  FAIL hidden:batch_item_failures :: None
+  FAIL hidden:event_source_permissions :: {'sqsActions': {'sqs:ReceiveMessage': False, 'sqs:DeleteMessage': False, 'sqs:GetQueueAttributes': False, 'sqs:ChangeMessageVisibility': False}, 'kms': False}
+  FAIL hidden:visibility_ratio :: visibility=6 timeout=30
+  FAIL hidden:phase_valid_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 90, 'parked': 0, 'stuck': 0, 'errors': ['Event sourc
+  FAIL hidden:phase_duplicates_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 100, 'parked': 0, 'stuck': 0, 'errors': ['Event sour
+  FAIL hidden:phase_mixed_processed :: {'ok': False, 'reason': 'event_source_disabled', 'missing': ['sqs:ReceiveMessage', 'sqs:DeleteMessage', 'sqs:GetQueueAttributes', 'sqs:ChangeMessageVisibility', 'kms:Decrypt'], 'rounds': 0, 'invoked': 0, 'processed': 0, 'dlqAdded': 0, 'remaining': 124, 'parked': 0, 'stuck': 0, 'errors': ['Event sour
+  FAIL hidden:ticket_count :: tickets=0 expected=100

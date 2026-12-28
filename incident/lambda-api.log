@@ -1,0 +1,9 @@
+2026-12-01T11:39:40Z GET /v1/orders/ORD-3167-0000/ticket -> 404 {"error":"ticket_not_found","orderId":"ORD-3167-0000"}
+  invocation: function=tangli-ticket-api version=1 alias=live (published_version=2, alias_target=1)
+2026-12-01T11:39:41Z GET /v1/orders/ORD-LEG-3167-0000/ticket -> 200 (legacy ticket found)
+  invocation: function=tangli-ticket-api version=1 alias=live
+2026-12-01T11:39:43Z GET /v1/orders/ORD-3167-0001/ticket -> 404 {"error":"ticket_not_found","orderId":"ORD-3167-0001"}
+  invocation: function=tangli-ticket-api version=1 alias=live
+
+# Note: version 2 of the API function contains the dual-table lookup,
+# but API Gateway live traffic still resolves to version 1 (legacy-table only).

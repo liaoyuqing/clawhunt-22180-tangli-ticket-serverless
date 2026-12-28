@@ -1,0 +1,7 @@
+{
+  "name": "tangli-ticket-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared domain helpers for the Tangli ticket exercise (synthetic data only)"
+}

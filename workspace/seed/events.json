@@ -1,0 +1,1442 @@
+[
+  {
+    "messageId": "msg-13167-v-0000",
+    "body": "{\"orderId\":\"ORD-3167-0000\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1745e319632b1f98318b74d98939069b2cdd6483fc5de48e52936959b181c849\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0000"
+  },
+  {
+    "messageId": "msg-13167-v-0001",
+    "body": "{\"orderId\":\"ORD-3167-0001\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c6fe4d9da168cd9f7e182fda591e12ef48d4299b7b84b9d07dda7404415640e8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0001"
+  },
+  {
+    "messageId": "msg-13167-v-0002",
+    "body": "{\"orderId\":\"ORD-3167-0002\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d8f0aa20cb9aa129411211d451066054a775a5101957cadb7caa255c9ece818a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0002"
+  },
+  {
+    "messageId": "msg-13167-v-0003",
+    "body": "{\"orderId\":\"ORD-3167-0003\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7081cf5fc0b6574b3dfdd862d76e29d94c6dbc33eccd4ee331cc99818f3d46ce\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0003"
+  },
+  {
+    "messageId": "msg-13167-v-0004",
+    "body": "{\"orderId\":\"ORD-3167-0004\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"54bf045668cba7ad1dd529b20c8712842dfb88775b45e1748aaaa02702e88c11\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0004"
+  },
+  {
+    "messageId": "msg-13167-v-0005",
+    "body": "{\"orderId\":\"ORD-3167-0005\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f884df2d6a7c46327e89c9572f1a2f5f0d84c476ae9cb0bef98627bdeac43fc2\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0005"
+  },
+  {
+    "messageId": "msg-13167-v-0006",
+    "body": "{\"orderId\":\"ORD-3167-0006\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5cabf045ccbd86742beb1d0bc4b7e24a28fc99b3a364b21fa48e7f69f0e6287d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0006"
+  },
+  {
+    "messageId": "msg-13167-v-0007",
+    "body": "{\"orderId\":\"ORD-3167-0007\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"33478f395c66d358b041b288ffab2982fd6ffb9b74720be3ad802ff2912447df\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0007"
+  },
+  {
+    "messageId": "msg-13167-v-0008",
+    "body": "{\"orderId\":\"ORD-3167-0008\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"16bb5d2f9024e765c6bbc05b53931190c3fb9e54c907d20f4408486cb7f4933a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0008"
+  },
+  {
+    "messageId": "msg-13167-v-0009",
+    "body": "{\"orderId\":\"ORD-3167-0009\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"37d812ea1568707248f03190232a609bcf48cbef05fe2f3fb49ed17311b1c44f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0009"
+  },
+  {
+    "messageId": "msg-13167-v-0010",
+    "body": "{\"orderId\":\"ORD-3167-0010\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1fee971c2d7557fb8111499e18bf8f6f647aa3ebe78631c5550d731526d714fd\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0010"
+  },
+  {
+    "messageId": "msg-13167-v-0011",
+    "body": "{\"orderId\":\"ORD-3167-0011\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1aa6e89dcbb5669292ec7e6e6ba81c4ad6bb2c52b5eb500e557e6b6e07affe65\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0011"
+  },
+  {
+    "messageId": "msg-13167-v-0012",
+    "body": "{\"orderId\":\"ORD-3167-0012\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ac1097ba22b1292f632c87b9b690086649e6755e674ad4a7beb9d15ea5932530\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0012"
+  },
+  {
+    "messageId": "msg-13167-v-0013",
+    "body": "{\"orderId\":\"ORD-3167-0013\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"67ea6857a3c5a882c0181f66490250b752054ddc1e28643fc9a5d32540d065f1\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0013"
+  },
+  {
+    "messageId": "msg-13167-v-0014",
+    "body": "{\"orderId\":\"ORD-3167-0014\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"32e3b1a58135039d61b737d9eee961acbb55100853509c7751e2e3975c207aa2\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0014"
+  },
+  {
+    "messageId": "msg-13167-v-0015",
+    "body": "{\"orderId\":\"ORD-3167-0015\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0b10a458f879c77d3c827a642eda5b96a130afe8ac26ad06b5e078d3aa467005\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0015"
+  },
+  {
+    "messageId": "msg-13167-v-0016",
+    "body": "{\"orderId\":\"ORD-3167-0016\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f897b82e1de7ae3ed2b969dfa58ee1bbe74e6659b344013ee28089b302400cb1\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0016"
+  },
+  {
+    "messageId": "msg-13167-v-0017",
+    "body": "{\"orderId\":\"ORD-3167-0017\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1d340281357602feb8fdee36297e5f458a1266d0657b0e17079bc3e74935a1f9\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0017"
+  },
+  {
+    "messageId": "msg-13167-v-0018",
+    "body": "{\"orderId\":\"ORD-3167-0018\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"33aaca329b20f8e740a6a3236105e4fe3d86f833be8ca8a949d0193c55a19d48\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0018"
+  },
+  {
+    "messageId": "msg-13167-v-0019",
+    "body": "{\"orderId\":\"ORD-3167-0019\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3a96ead79cb863481b31ea1d0e4b18a7977026abff5f48bd128a1411563b4063\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0019"
+  },
+  {
+    "messageId": "msg-13167-v-0020",
+    "body": "{\"orderId\":\"ORD-3167-0020\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a23477213a116e3f31e0c5ea1d4171c84b591169898b329491e9498883855b2f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0020"
+  },
+  {
+    "messageId": "msg-13167-v-0021",
+    "body": "{\"orderId\":\"ORD-3167-0021\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"93d0805947833cb5c3c111370452b777cb51fdefe3c7a8c88537bb5f6dfc04cb\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0021"
+  },
+  {
+    "messageId": "msg-13167-v-0022",
+    "body": "{\"orderId\":\"ORD-3167-0022\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"737285986511f782db98d66fe4cc5bb9b02230b5d6459dcf51b714d801f3f416\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0022"
+  },
+  {
+    "messageId": "msg-13167-v-0023",
+    "body": "{\"orderId\":\"ORD-3167-0023\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a41579abc62a3711c9b597fdf766ad0d4e69ae686ee3a588a7a6693e26712916\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0023"
+  },
+  {
+    "messageId": "msg-13167-v-0024",
+    "body": "{\"orderId\":\"ORD-3167-0024\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-09\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"67f77b564b67cef078882725a13dad2a6d8c016343f96a3f39351dfafc436bd5\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0024"
+  },
+  {
+    "messageId": "msg-13167-v-0025",
+    "body": "{\"orderId\":\"ORD-3167-0025\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-16\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"525a635c62110966218c6f86d6aa6fd5a3961dfa4a6ec2d310217078e9213aad\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0025"
+  },
+  {
+    "messageId": "msg-13167-v-0026",
+    "body": "{\"orderId\":\"ORD-3167-0026\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-23\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"412e68d288903e0b63bbc7efaa2bd2be34d0da25b2ea4c0f9fa3b3c105edaebd\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0026"
+  },
+  {
+    "messageId": "msg-13167-v-0027",
+    "body": "{\"orderId\":\"ORD-3167-0027\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-30\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2cfcd80aa8dbcd99ba0738e3688171bc6df449fe41b64490e4216ac95184da2d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0027"
+  },
+  {
+    "messageId": "msg-13167-v-0028",
+    "body": "{\"orderId\":\"ORD-3167-0028\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-37\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9ec256f7cbed74c82cfc6d13919f793ae8fb4514b71c8797f065bc104cabf69b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0028"
+  },
+  {
+    "messageId": "msg-13167-v-0029",
+    "body": "{\"orderId\":\"ORD-3167-0029\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-04\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"41b445ee67b5e639ae4ed69444ea87091a4951208fb8038e7da4ce3bea4e7b84\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0029"
+  },
+  {
+    "messageId": "msg-13167-v-0030",
+    "body": "{\"orderId\":\"ORD-3167-0030\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-11\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"de16f670ab0660ed1bc366291e64b3fa4d2a05b4bc7ced6fc58c9699363702c8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0030"
+  },
+  {
+    "messageId": "msg-13167-v-0031",
+    "body": "{\"orderId\":\"ORD-3167-0031\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-18\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0f598f36021f1d83802c4df3de9652e9c0bf75e8d2d3ee4b9b1593cdd5c86d92\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0031"
+  },
+  {
+    "messageId": "msg-13167-v-0032",
+    "body": "{\"orderId\":\"ORD-3167-0032\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-25\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9fec15dfbc71cc62d9d9fa472150b5dfb496c4580a540d98c1e32a802c2cec5f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0032"
+  },
+  {
+    "messageId": "msg-13167-v-0033",
+    "body": "{\"orderId\":\"ORD-3167-0033\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-32\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"befc8723d79bca0d5300e9cf06b651ef1bd152e4bb31a7d1da05235f1a1f3c44\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0033"
+  },
+  {
+    "messageId": "msg-13167-v-0034",
+    "body": "{\"orderId\":\"ORD-3167-0034\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-39\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"de20185e8f7f6a3f78e4530438e0103b30aedca02011dbdb03fbc60739316017\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0034"
+  },
+  {
+    "messageId": "msg-13167-v-0035",
+    "body": "{\"orderId\":\"ORD-3167-0035\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-06\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"bccf53f3a8df1d4e9bf426128a91cf05035db5e3e4752152a21581e112b722d8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0035"
+  },
+  {
+    "messageId": "msg-13167-v-0036",
+    "body": "{\"orderId\":\"ORD-3167-0036\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-13\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"307741782a4a75e5f10b7756015ba2d8344b5d91a1845d6e2022e8137ecf8b18\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0036"
+  },
+  {
+    "messageId": "msg-13167-v-0037",
+    "body": "{\"orderId\":\"ORD-3167-0037\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-20\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"bd75c1b120cb8f31f7ea56aaaedefce2fb6440806d1d61cf73df221b48534434\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0037"
+  },
+  {
+    "messageId": "msg-13167-v-0038",
+    "body": "{\"orderId\":\"ORD-3167-0038\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-27\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"758720970271e1993e794f5fd9e7358d104b67031fae2790d1a97f99aeb8f9d4\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0038"
+  },
+  {
+    "messageId": "msg-13167-v-0039",
+    "body": "{\"orderId\":\"ORD-3167-0039\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-34\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"241f678d9bccaac5234e3f9d4a2b72a484aac0f781072da7168168c17c80958f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0039"
+  },
+  {
+    "messageId": "msg-13167-v-0040",
+    "body": "{\"orderId\":\"ORD-3167-0040\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4843dc89b8c0dcb319c2f644510d608677ef88ddcb1fffbe69477494e2584f87\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0040"
+  },
+  {
+    "messageId": "msg-13167-v-0041",
+    "body": "{\"orderId\":\"ORD-3167-0041\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"438c54dd439fdabda63944ba00b4c8d72407bfeba84329de74fd38676aa28f94\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0041"
+  },
+  {
+    "messageId": "msg-13167-v-0042",
+    "body": "{\"orderId\":\"ORD-3167-0042\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"735bfa7b9209afb4383f7bbac11675f6b7f37af3f0edbef17460ef230134d36a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0042"
+  },
+  {
+    "messageId": "msg-13167-v-0043",
+    "body": "{\"orderId\":\"ORD-3167-0043\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9aef9f017874950a74b20686e89b24f818d3ec40b4c6bc82f7f617e12c373584\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0043"
+  },
+  {
+    "messageId": "msg-13167-v-0044",
+    "body": "{\"orderId\":\"ORD-3167-0044\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a5a85b83acafdf26af464b907ff5395bef192c4e5874f77fa6141e203ab12a06\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0044"
+  },
+  {
+    "messageId": "msg-13167-v-0045",
+    "body": "{\"orderId\":\"ORD-3167-0045\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3face8a82250941a29e3b5f5e269d75d8a679579859095c472b65e85a7820cd5\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0045"
+  },
+  {
+    "messageId": "msg-13167-v-0046",
+    "body": "{\"orderId\":\"ORD-3167-0046\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b15c56407f71642dae46fcdea09264c0598062fe4e82c77f7111ff80eebf40bd\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0046"
+  },
+  {
+    "messageId": "msg-13167-v-0047",
+    "body": "{\"orderId\":\"ORD-3167-0047\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"09afeef85d492b30bf0f17fcb393307acfc5448e8b8c9d00012dca49a7299269\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0047"
+  },
+  {
+    "messageId": "msg-13167-v-0048",
+    "body": "{\"orderId\":\"ORD-3167-0048\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8101a13b17f77b417b5646761302e48c229aed708c6322558602e09a672ee7f8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0048"
+  },
+  {
+    "messageId": "msg-13167-v-0049",
+    "body": "{\"orderId\":\"ORD-3167-0049\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c238f487a402b485dd99c8311bd50821d8ccb649ca928eec6da5f9f0f9e520ac\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0049"
+  },
+  {
+    "messageId": "msg-13167-v-0050",
+    "body": "{\"orderId\":\"ORD-3167-0050\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5318e7804b99f756cc4a5aade2fe2caf37b537785707b5fe2aefb871c2dc84fa\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0050"
+  },
+  {
+    "messageId": "msg-13167-v-0051",
+    "body": "{\"orderId\":\"ORD-3167-0051\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c56a0f021d44be1b5eae9d26e0d97509be914563b6b32cb798f388fc18e677d5\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0051"
+  },
+  {
+    "messageId": "msg-13167-v-0052",
+    "body": "{\"orderId\":\"ORD-3167-0052\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c4d0e4c5e1acec03a554c64d5aebc0e2b28b547067ab742e0db35fd4f099f004\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0052"
+  },
+  {
+    "messageId": "msg-13167-v-0053",
+    "body": "{\"orderId\":\"ORD-3167-0053\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0b9aa91e78dad6b69a4d7199a8c38d279b20e42c69312cf9f6f6bd4f1fd98014\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0053"
+  },
+  {
+    "messageId": "msg-13167-v-0054",
+    "body": "{\"orderId\":\"ORD-3167-0054\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"980973297f5f4985ffdfb0978c0d711bb955570bb0651ee7af97bbd7fdbf18d2\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0054"
+  },
+  {
+    "messageId": "msg-13167-v-0055",
+    "body": "{\"orderId\":\"ORD-3167-0055\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e0fc2a694a3a92a404baae00ff4a920f84cd94df8c74bcbaf4ad6471fce7eed4\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0055"
+  },
+  {
+    "messageId": "msg-13167-v-0056",
+    "body": "{\"orderId\":\"ORD-3167-0056\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1b27b127a509a7bc16db8bd46ca800bd336df78704804a3153cf58d52a995362\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0056"
+  },
+  {
+    "messageId": "msg-13167-v-0057",
+    "body": "{\"orderId\":\"ORD-3167-0057\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3cb12b3d5594bb93b440c3e7b39f9c74565019f3194da98987f72e660ccb3f46\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0057"
+  },
+  {
+    "messageId": "msg-13167-v-0058",
+    "body": "{\"orderId\":\"ORD-3167-0058\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"203c2b0020cac7bc83da8a76b99325dd97be1f6f7fcbb4652c8585fae6264840\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0058"
+  },
+  {
+    "messageId": "msg-13167-v-0059",
+    "body": "{\"orderId\":\"ORD-3167-0059\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"55c79764b444424819ab6f622d098a630de78f17bae8363bb68c189d95c5d71d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0059"
+  },
+  {
+    "messageId": "msg-13167-v-0060",
+    "body": "{\"orderId\":\"ORD-3167-0060\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"16d328453667bb9e79d49dcae9bd815e45a48c967efdfefabe5bff2083a61e19\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0060"
+  },
+  {
+    "messageId": "msg-13167-v-0061",
+    "body": "{\"orderId\":\"ORD-3167-0061\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2a8903ad196fae286b024325145e8906fbd0c3286951a990f6ae65231b48d854\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0061"
+  },
+  {
+    "messageId": "msg-13167-v-0062",
+    "body": "{\"orderId\":\"ORD-3167-0062\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8cbd98b72ce1850dd5d1381b431bc4d60046e5ac938531c800455603debc608e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0062"
+  },
+  {
+    "messageId": "msg-13167-v-0063",
+    "body": "{\"orderId\":\"ORD-3167-0063\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"fff7bb26f748fdcfbc0fe93da07cdcfacd48a282bb202bf910f4d7db3c501342\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0063"
+  },
+  {
+    "messageId": "msg-13167-v-0064",
+    "body": "{\"orderId\":\"ORD-3167-0064\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-09\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7a2fb8bc555ec28cc65aa91f8172b45c27abd71a5490d7a9fff8baef94867d20\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0064"
+  },
+  {
+    "messageId": "msg-13167-v-0065",
+    "body": "{\"orderId\":\"ORD-3167-0065\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-16\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"65002652102b3fc09747591b99fe8d65533dc29ca562941b968eae79047c83b6\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0065"
+  },
+  {
+    "messageId": "msg-13167-v-0066",
+    "body": "{\"orderId\":\"ORD-3167-0066\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-23\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f7712558c3d1022906c23b23ac661b7ea3ec9447825cb47e9c7aeb6e39be413a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0066"
+  },
+  {
+    "messageId": "msg-13167-v-0067",
+    "body": "{\"orderId\":\"ORD-3167-0067\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-30\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d9db55336c545e2ac65de50cd7d7df527296485d7266b58eff0574749a3c2557\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0067"
+  },
+  {
+    "messageId": "msg-13167-v-0068",
+    "body": "{\"orderId\":\"ORD-3167-0068\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-37\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5034945cbc8b2f444092994d16dc19fa3691d0d5cfbd27a258735a22b91b704f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0068"
+  },
+  {
+    "messageId": "msg-13167-v-0069",
+    "body": "{\"orderId\":\"ORD-3167-0069\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-04\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"34e73149ab9ed391d141c63bba4b7293f3c285751497e0f0de82b52ee63122a4\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0069"
+  },
+  {
+    "messageId": "msg-13167-v-0070",
+    "body": "{\"orderId\":\"ORD-3167-0070\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-11\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5f8cb56380060cf47a170d3f961dd065a768d21cbc314e4191ddcfcfb6a1d8dc\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0070"
+  },
+  {
+    "messageId": "msg-13167-v-0071",
+    "body": "{\"orderId\":\"ORD-3167-0071\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-18\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"37e59365f237cc8d4c4252ebded45ebf56d50e41ae5aae772416c5dbccbacbdb\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0071"
+  },
+  {
+    "messageId": "msg-13167-v-0072",
+    "body": "{\"orderId\":\"ORD-3167-0072\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-25\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4b38db7e8d5485f137efff49185c372928c55c118d5976da3144adee670f1cec\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0072"
+  },
+  {
+    "messageId": "msg-13167-v-0073",
+    "body": "{\"orderId\":\"ORD-3167-0073\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-32\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0492e64ce36304097d1dd610be9f800980b97326ed96ad255ca951366db72b9f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0073"
+  },
+  {
+    "messageId": "msg-13167-v-0074",
+    "body": "{\"orderId\":\"ORD-3167-0074\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-39\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b510009c4c0f0b9d7133043d0be265b6ebea91c5cb268fb2923d9926728d9de5\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0074"
+  },
+  {
+    "messageId": "msg-13167-v-0075",
+    "body": "{\"orderId\":\"ORD-3167-0075\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-06\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"50d1a200f5d625febf7d7f9062cdce3847ed891090b42d20128299528232ba92\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0075"
+  },
+  {
+    "messageId": "msg-13167-v-0076",
+    "body": "{\"orderId\":\"ORD-3167-0076\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-13\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"481cf3ae1ea40204313812c6bf45ab370159eb7fa1a60d97b08ef9f468b9c8f6\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0076"
+  },
+  {
+    "messageId": "msg-13167-v-0077",
+    "body": "{\"orderId\":\"ORD-3167-0077\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-20\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"640c9a4cf6eeca62acdf210938251a64a83dd951e4076b9e4cb54f112644c9be\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0077"
+  },
+  {
+    "messageId": "msg-13167-v-0078",
+    "body": "{\"orderId\":\"ORD-3167-0078\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-27\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"31c96cf91ef42a982d515e4d3ea650d936e5b0c51665738070814bdbe9011b0e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0078"
+  },
+  {
+    "messageId": "msg-13167-v-0079",
+    "body": "{\"orderId\":\"ORD-3167-0079\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-34\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"6fce122123e978ae45c9ebbdd2d74b613fcc2b0c6d519e610d2df2410a399f8a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0079"
+  },
+  {
+    "messageId": "msg-13167-v-0080",
+    "body": "{\"orderId\":\"ORD-3167-0080\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"88d54e1dc5fe137b8b5de4f211e5254c7537626fe45cefcd88af954c2b652093\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0080"
+  },
+  {
+    "messageId": "msg-13167-v-0081",
+    "body": "{\"orderId\":\"ORD-3167-0081\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4a375a09c191652b646c7095ffb4cb3d747105d18ca39303e9272831eb068cb7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0081"
+  },
+  {
+    "messageId": "msg-13167-v-0082",
+    "body": "{\"orderId\":\"ORD-3167-0082\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d9a27d575e96430f6303d290ff62bdad6999ebe6c37f694f5f8030a1eaf79d1a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0082"
+  },
+  {
+    "messageId": "msg-13167-v-0083",
+    "body": "{\"orderId\":\"ORD-3167-0083\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9ffd5db18f55aa69ab7695ab653c824cfbd21ec8864ec63742563aa0b24cbcc7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0083"
+  },
+  {
+    "messageId": "msg-13167-v-0084",
+    "body": "{\"orderId\":\"ORD-3167-0084\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f1aff29c86b3cfe6e167f8bda4af304ad433b57140faec210fd5d371a472b1c1\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0084"
+  },
+  {
+    "messageId": "msg-13167-v-0085",
+    "body": "{\"orderId\":\"ORD-3167-0085\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"fbc9699622418f93a6e9e505c14a2c6755826c92491278bec53f12d3052e11eb\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0085"
+  },
+  {
+    "messageId": "msg-13167-v-0086",
+    "body": "{\"orderId\":\"ORD-3167-0086\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"af3f5cef03ccf462627bebbec4ecbbd99a5a94dd3bee5cca01c6d6c8779a4010\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0086"
+  },
+  {
+    "messageId": "msg-13167-v-0087",
+    "body": "{\"orderId\":\"ORD-3167-0087\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f6801c6b0ae990ac3130df71bead8352315119e661352524b7798d08d9620b3d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0087"
+  },
+  {
+    "messageId": "msg-13167-v-0088",
+    "body": "{\"orderId\":\"ORD-3167-0088\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7b4005d7756a1148d475199d95c324a301ab50889df4a0d6ba908e686f620645\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0088"
+  },
+  {
+    "messageId": "msg-13167-v-0089",
+    "body": "{\"orderId\":\"ORD-3167-0089\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"75d150c63ee5ffb6b79c398b129d216e63a61266395a1ac643fe784b7d69863a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0089"
+  },
+  {
+    "messageId": "msg-13167-v-0090",
+    "body": "{\"orderId\":\"ORD-3167-0090\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2fad07d8e5c426a6390890e693f230dd41e9c851c62d3db4fbddacf375d98811\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0090"
+  },
+  {
+    "messageId": "msg-13167-v-0091",
+    "body": "{\"orderId\":\"ORD-3167-0091\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ad96f8290a6e3bc57ac66df366261b11c46d0e4c1512074d0c433d6f5ad45e63\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0091"
+  },
+  {
+    "messageId": "msg-13167-v-0092",
+    "body": "{\"orderId\":\"ORD-3167-0092\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1c9d9e3b1a69902b5bedd648ebd535c26786285b86f17de91c351efb99564b9b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0092"
+  },
+  {
+    "messageId": "msg-13167-v-0093",
+    "body": "{\"orderId\":\"ORD-3167-0093\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ab4a57bcae32b4632dc26ea8eeeeec1edf8f84ba8213c366fa7ab25e61e85f60\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0093"
+  },
+  {
+    "messageId": "msg-13167-v-0094",
+    "body": "{\"orderId\":\"ORD-3167-0094\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"af31d412fa2c840cbe734352c7570e891d6faaafde1d60ff523864f42319cf3f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0094"
+  },
+  {
+    "messageId": "msg-13167-v-0095",
+    "body": "{\"orderId\":\"ORD-3167-0095\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"32c1879efcf3adbe01e64b07fdb1246f852b281e2411100456b05cd3222b123f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0095"
+  },
+  {
+    "messageId": "msg-13167-v-0096",
+    "body": "{\"orderId\":\"ORD-3167-0096\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4eeee0eee6a51026ba766001d8342483a4ab80f4d55a50e8eb2f0d428ee20450\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0096"
+  },
+  {
+    "messageId": "msg-13167-v-0097",
+    "body": "{\"orderId\":\"ORD-3167-0097\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"cd43ba9991825b1aa6108468ade5a154c94737e06f59f3977df92edf93e887d9\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0097"
+  },
+  {
+    "messageId": "msg-13167-v-0098",
+    "body": "{\"orderId\":\"ORD-3167-0098\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"dec2baa19e8c8c474487837e387f056740980e82282d093fe1ffb2186de7522d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0098"
+  },
+  {
+    "messageId": "msg-13167-v-0099",
+    "body": "{\"orderId\":\"ORD-3167-0099\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8c5d86510939b5fff33695c84dee62d195757a5b3f6692f1a38e796c7181952a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0099"
+  },
+  {
+    "messageId": "msg-13167-v-0100",
+    "body": "{\"orderId\":\"ORD-3167-0100\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c60cf32c176ffb2cbbcb6f4ec5d20859f446b8670bdc684adc3a41172d73cd0d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0100"
+  },
+  {
+    "messageId": "msg-13167-v-0101",
+    "body": "{\"orderId\":\"ORD-3167-0101\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d79fb50a99807b355ee32a2060989d05378f5390c2996cfe74e454b0ce1162c2\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0101"
+  },
+  {
+    "messageId": "msg-13167-v-0102",
+    "body": "{\"orderId\":\"ORD-3167-0102\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"6e1ebaba8d872a801adf1f31aa4deda094270b29888cf1c49f1a1c34ad8dd696\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0102"
+  },
+  {
+    "messageId": "msg-13167-v-0103",
+    "body": "{\"orderId\":\"ORD-3167-0103\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5a5eb812f31bf001db5667c4e70eab7807f8ec2a8d27d21bd1f24cc006beafab\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0103"
+  },
+  {
+    "messageId": "msg-13167-v-0104",
+    "body": "{\"orderId\":\"ORD-3167-0104\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-09\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b8574d045395aa6ebf9574549151bad5a2026ef3266c79db7f117c10f290e835\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0104"
+  },
+  {
+    "messageId": "msg-13167-v-0105",
+    "body": "{\"orderId\":\"ORD-3167-0105\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-16\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"539a9592070ef49b8b5d4e83cb77dbaa095dca69129d2f70e2957da5acb00bce\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0105"
+  },
+  {
+    "messageId": "msg-13167-v-0106",
+    "body": "{\"orderId\":\"ORD-3167-0106\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-23\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1f58e6b4f160c57f08654bccc15389a573386d4c35e017e8565f26ea5556453c\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0106"
+  },
+  {
+    "messageId": "msg-13167-v-0107",
+    "body": "{\"orderId\":\"ORD-3167-0107\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-30\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"77aa18f7f30d8b586d1169402ca719984adafe9fd7004a018f4f9be38fa62632\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0107"
+  },
+  {
+    "messageId": "msg-13167-v-0108",
+    "body": "{\"orderId\":\"ORD-3167-0108\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-37\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a002911a6d6db985dd69a420ef78fa2100ff1ea8252d8f0faeb5fa88c80d73f8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0108"
+  },
+  {
+    "messageId": "msg-13167-v-0109",
+    "body": "{\"orderId\":\"ORD-3167-0109\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-04\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e8f1f0ed18dd7a238e05068847fb48bbd7549edb2bfdbe5a49dc9810adba3812\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0109"
+  },
+  {
+    "messageId": "msg-13167-v-0110",
+    "body": "{\"orderId\":\"ORD-3167-0110\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-11\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"555d369b7671b1e31710783477a9d5a1432161d27b9e8a16bc929d6dc6f2f0c9\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0110"
+  },
+  {
+    "messageId": "msg-13167-v-0111",
+    "body": "{\"orderId\":\"ORD-3167-0111\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-18\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b4ebefd1e1d677f31b06d3478b5add989dde543a5c9a2073aef34ebaa45d6ed0\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0111"
+  },
+  {
+    "messageId": "msg-13167-v-0112",
+    "body": "{\"orderId\":\"ORD-3167-0112\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-25\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"58efa5cffe2d95c3b07d8f328f67327681de2979cd38ddbabab652000d669171\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0112"
+  },
+  {
+    "messageId": "msg-13167-v-0113",
+    "body": "{\"orderId\":\"ORD-3167-0113\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-32\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7651c0ac549c5ca61d671ffaf680ee38a9014f41d9f34fdf253b5dd876392f53\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0113"
+  },
+  {
+    "messageId": "msg-13167-v-0114",
+    "body": "{\"orderId\":\"ORD-3167-0114\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-39\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"11964ee90e6653ff732a5d23695e586c0bffb8420ebb079609a5886d6c2bd09e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0114"
+  },
+  {
+    "messageId": "msg-13167-v-0115",
+    "body": "{\"orderId\":\"ORD-3167-0115\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-06\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d6f10df1d1b492586e9763851b3ad91598bc9e4dc97f3ad22996ca1581366854\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0115"
+  },
+  {
+    "messageId": "msg-13167-v-0116",
+    "body": "{\"orderId\":\"ORD-3167-0116\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-13\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"bd1889e28dab027ee22e2d753dc34120b5a73a6728c2506a6b3a9c192d90ce96\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0116"
+  },
+  {
+    "messageId": "msg-13167-v-0117",
+    "body": "{\"orderId\":\"ORD-3167-0117\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-20\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"39f67f17891471a3e4d7e90d7927a21ac799c27af6c9f41dfba1273e5cc53520\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0117"
+  },
+  {
+    "messageId": "msg-13167-v-0118",
+    "body": "{\"orderId\":\"ORD-3167-0118\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-27\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"cf2bf24c92fc7df8bc9e8a7b199f053dedd852384dd516b06f7561e77e9cf55a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0118"
+  },
+  {
+    "messageId": "msg-13167-v-0119",
+    "body": "{\"orderId\":\"ORD-3167-0119\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-34\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"76459f10ddfaa630ad84bd937d1f41235f6893ba2826635748c90b3d61d91ce8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0119"
+  },
+  {
+    "messageId": "msg-13167-v-0120",
+    "body": "{\"orderId\":\"ORD-3167-0120\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c0e0b38de5f1f46be73a10cb785140e317fb3d6bef6396a28e83feda4b630351\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0120"
+  },
+  {
+    "messageId": "msg-13167-v-0121",
+    "body": "{\"orderId\":\"ORD-3167-0121\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1c76c6eafaa6f89cb911a738ab72544ce6025d7cfb24060cea86cc07932dbeef\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0121"
+  },
+  {
+    "messageId": "msg-13167-v-0122",
+    "body": "{\"orderId\":\"ORD-3167-0122\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"553f26c8b29d791b6c03fd8f4f76647dbbeaedaead6726cda58e71e03c414214\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0122"
+  },
+  {
+    "messageId": "msg-13167-v-0123",
+    "body": "{\"orderId\":\"ORD-3167-0123\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e20b3c5c0e10beadeb43823733126209bbf44d719cf50240e81bdf200490873d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0123"
+  },
+  {
+    "messageId": "msg-13167-v-0124",
+    "body": "{\"orderId\":\"ORD-3167-0124\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ed580f1aebdcf605258fb97069cae76dfaf5a3f332158a1e066415cbbc8acb2d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0124"
+  },
+  {
+    "messageId": "msg-13167-v-0125",
+    "body": "{\"orderId\":\"ORD-3167-0125\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7311e5d353e565247b011ba60fb716d1ed2aae368721c172141ecd6ca276e613\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0125"
+  },
+  {
+    "messageId": "msg-13167-v-0126",
+    "body": "{\"orderId\":\"ORD-3167-0126\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"6a5fe33c7e307c3fa00d3a40b8213e7378b0cfa8909732d411036ed3df15923d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0126"
+  },
+  {
+    "messageId": "msg-13167-v-0127",
+    "body": "{\"orderId\":\"ORD-3167-0127\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"05e941a1999dafc8eef50d5dff865186aef30a951c2bf2bb33f359c389fca1c7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0127"
+  },
+  {
+    "messageId": "msg-13167-v-0128",
+    "body": "{\"orderId\":\"ORD-3167-0128\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"54a021b3cfbe538e0e506b281db44ef6e308f199d3d343b2e62e4ffdea452b68\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0128"
+  },
+  {
+    "messageId": "msg-13167-v-0129",
+    "body": "{\"orderId\":\"ORD-3167-0129\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"106e9e76cf4a57b0f91734e5621591ad2cdc742058e079da30d12fb881713f80\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0129"
+  },
+  {
+    "messageId": "msg-13167-v-0130",
+    "body": "{\"orderId\":\"ORD-3167-0130\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e8ee5ffb70ec875956ae634c8d427c1f9935e404af97b8e61de2b7459a8fea62\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0130"
+  },
+  {
+    "messageId": "msg-13167-v-0131",
+    "body": "{\"orderId\":\"ORD-3167-0131\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d8eb301fc9971899c26fc62449fcd27cd131d0b0af95024e30a4f85f28aa9923\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0131"
+  },
+  {
+    "messageId": "msg-13167-v-0132",
+    "body": "{\"orderId\":\"ORD-3167-0132\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d3aa65e4c77d4e4105ce07bbd816a4005ab6020da233f872243a3b571431beb2\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0132"
+  },
+  {
+    "messageId": "msg-13167-v-0133",
+    "body": "{\"orderId\":\"ORD-3167-0133\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"6d08f9b4975beca32a135553af35288789e434bfbff5ab91afb21058efc4cbf8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0133"
+  },
+  {
+    "messageId": "msg-13167-v-0134",
+    "body": "{\"orderId\":\"ORD-3167-0134\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1451df87fe3ddbb599c6e7f84330ef08b1091a33b76311330bd2c05b7c110090\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0134"
+  },
+  {
+    "messageId": "msg-13167-v-0135",
+    "body": "{\"orderId\":\"ORD-3167-0135\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"63f18f8e141b55925997051ebec1e77f73620393a2aa3ad983aca2123c748fd3\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0135"
+  },
+  {
+    "messageId": "msg-13167-v-0136",
+    "body": "{\"orderId\":\"ORD-3167-0136\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"47fe17dcb4b21b5f422bfd1bc0c075bf8d7687bf00e6a594319a8820138e504c\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0136"
+  },
+  {
+    "messageId": "msg-13167-v-0137",
+    "body": "{\"orderId\":\"ORD-3167-0137\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"68f3eaaf08985859a19a481b01e9d351b9377782698efc49703dddb6a2785288\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0137"
+  },
+  {
+    "messageId": "msg-13167-v-0138",
+    "body": "{\"orderId\":\"ORD-3167-0138\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e98e35482eb3033370708e67b264b203f794059090d4275c52265791680b87a8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0138"
+  },
+  {
+    "messageId": "msg-13167-v-0139",
+    "body": "{\"orderId\":\"ORD-3167-0139\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d7ae2e07f54b9dc4e0bbb7edfa3ee562fb9cfecf611f968ba5cf76e43ed67b91\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0139"
+  },
+  {
+    "messageId": "msg-13167-v-0140",
+    "body": "{\"orderId\":\"ORD-3167-0140\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ef781b4fa1d6d3ac86394f80b605a938362691772661f1b83b97ac83e24398a7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0140"
+  },
+  {
+    "messageId": "msg-13167-v-0141",
+    "body": "{\"orderId\":\"ORD-3167-0141\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"01d0589a79de9a13f097fde55a5b671df5745ba8d6f0c4af5322055f364e45cb\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0141"
+  },
+  {
+    "messageId": "msg-13167-v-0142",
+    "body": "{\"orderId\":\"ORD-3167-0142\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0b465c89375be3c5ee7944052b77a256a3374c630f68c8ccb0c82f0790395e8c\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0142"
+  },
+  {
+    "messageId": "msg-13167-v-0143",
+    "body": "{\"orderId\":\"ORD-3167-0143\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"029d116b385b31c3c7365f9a6891cc7361b3886126d6afd4d98f05b4d169d1d6\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0143"
+  },
+  {
+    "messageId": "msg-13167-v-0144",
+    "body": "{\"orderId\":\"ORD-3167-0144\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-09\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"e63671b92b3a7f579da490d9485e8f4eae28e71465be5c500d9fbb6f4b43eb0b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0144"
+  },
+  {
+    "messageId": "msg-13167-v-0145",
+    "body": "{\"orderId\":\"ORD-3167-0145\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-16\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"688474319df9b001e026047f737d72c026380263364b9af3d883db66ad21ab4e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0145"
+  },
+  {
+    "messageId": "msg-13167-v-0146",
+    "body": "{\"orderId\":\"ORD-3167-0146\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-23\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4c1ddb39b1c5c4d7522859f90bd7fb54e0c4d4b9edf6ff550c43d8a3254c0d2d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0146"
+  },
+  {
+    "messageId": "msg-13167-v-0147",
+    "body": "{\"orderId\":\"ORD-3167-0147\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-30\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"65c001f480950ec823d559f7477cbf1808dfdb489a2301430e6c1411ed85070b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0147"
+  },
+  {
+    "messageId": "msg-13167-v-0148",
+    "body": "{\"orderId\":\"ORD-3167-0148\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-37\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"254c265379501b774db107ec9c207aea4178c3d10ddccf0263e5172f90512655\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0148"
+  },
+  {
+    "messageId": "msg-13167-v-0149",
+    "body": "{\"orderId\":\"ORD-3167-0149\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-04\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b18e7b01a08f643702167670f0967ed5109590f95108af8b9c73d9cad7ac9d4e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0149"
+  },
+  {
+    "messageId": "msg-13167-v-0150",
+    "body": "{\"orderId\":\"ORD-3167-0150\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-11\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8fe13ce5093b0a5923a56ae3ad547014e98c99d84199dea63510a1de2e2e512a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0150"
+  },
+  {
+    "messageId": "msg-13167-v-0151",
+    "body": "{\"orderId\":\"ORD-3167-0151\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-18\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9d76dd5a7c1cbc7dd49beb243b131205c3db0614c566cc2c6bc51a82176eee20\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0151"
+  },
+  {
+    "messageId": "msg-13167-v-0152",
+    "body": "{\"orderId\":\"ORD-3167-0152\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-25\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"bff8ab44d3c1f158c9e484647f22147b75d87ca5e37df41a4054213374d990a7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0152"
+  },
+  {
+    "messageId": "msg-13167-v-0153",
+    "body": "{\"orderId\":\"ORD-3167-0153\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-32\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"742dee8c7422c569e893135cebd96d3e06c340f9870734ee373b481d213d2340\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0153"
+  },
+  {
+    "messageId": "msg-13167-v-0154",
+    "body": "{\"orderId\":\"ORD-3167-0154\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-39\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2f76d17f3b21c2120fb6d6f57174a4e3e8f15654a783094bf8af31d46b227a5d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0154"
+  },
+  {
+    "messageId": "msg-13167-v-0155",
+    "body": "{\"orderId\":\"ORD-3167-0155\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-06\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"39587f854d458799b18225e50905dc19c693d8321164eba81198574edc39203b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0155"
+  },
+  {
+    "messageId": "msg-13167-v-0156",
+    "body": "{\"orderId\":\"ORD-3167-0156\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-13\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2d6bb45c733bf9d48381674510e147ae4a12ee5de68ef7f7594d8fcfbbaa0c2d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0156"
+  },
+  {
+    "messageId": "msg-13167-v-0157",
+    "body": "{\"orderId\":\"ORD-3167-0157\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-20\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"85686e0d6ead7838f30aedd8bf96057fc47e9efdd69d8a33b3fbd50331325ce1\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0157"
+  },
+  {
+    "messageId": "msg-13167-v-0158",
+    "body": "{\"orderId\":\"ORD-3167-0158\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-27\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"997326b6b5d44419b785f783b9c452d070c91f665b02339bcb73c9e9f323b492\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0158"
+  },
+  {
+    "messageId": "msg-13167-v-0159",
+    "body": "{\"orderId\":\"ORD-3167-0159\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-34\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8952174b1d21eb0ff172ffd2a02b435ce5b277ddfea2c0a5b2132a239ea82416\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0159"
+  },
+  {
+    "messageId": "msg-13167-v-0160",
+    "body": "{\"orderId\":\"ORD-3167-0160\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f605c10948986f30f6018700d6bb6f09e3f5c5ba71365e5fa71ac88384942087\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0160"
+  },
+  {
+    "messageId": "msg-13167-v-0161",
+    "body": "{\"orderId\":\"ORD-3167-0161\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2fb20b5295fbd9e81c647567045fd2223447d6ba9cc8052404c99579db974a6d\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0161"
+  },
+  {
+    "messageId": "msg-13167-v-0162",
+    "body": "{\"orderId\":\"ORD-3167-0162\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"8001094bd8d7e7f125e60bb1104488f938b48c6bd4b070255237fa366036f173\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0162"
+  },
+  {
+    "messageId": "msg-13167-v-0163",
+    "body": "{\"orderId\":\"ORD-3167-0163\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"91e004f158d901246f884269e8aa859524f1306a5ae803b4543f5864fc71cc66\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0163"
+  },
+  {
+    "messageId": "msg-13167-v-0164",
+    "body": "{\"orderId\":\"ORD-3167-0164\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"710c85f5f1a067143bba7a8f64a64290d8e25a0e8064a0820a4d8604af4b6514\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0164"
+  },
+  {
+    "messageId": "msg-13167-v-0165",
+    "body": "{\"orderId\":\"ORD-3167-0165\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ccadcbb554746c56729b0ae399de1fc04edb8255202ad0069030ba52fbc8ba15\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0165"
+  },
+  {
+    "messageId": "msg-13167-v-0166",
+    "body": "{\"orderId\":\"ORD-3167-0166\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"92c8393296bbc19474d455d415ce3940a3d609b2f1b5371d358e583a33c5280f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0166"
+  },
+  {
+    "messageId": "msg-13167-v-0167",
+    "body": "{\"orderId\":\"ORD-3167-0167\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"facf267fe21d5763d398250694e3e75b3a08901c31dc7499604087bbedc75b7c\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0167"
+  },
+  {
+    "messageId": "msg-13167-v-0168",
+    "body": "{\"orderId\":\"ORD-3167-0168\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"eea16b7c1f9cb515f96b4633df2f0a1d92b4a9ae19b7f319ab0c89e51d7468bf\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0168"
+  },
+  {
+    "messageId": "msg-13167-v-0169",
+    "body": "{\"orderId\":\"ORD-3167-0169\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"fbbe9f9e6b982e907081fff093eb7de24e2510d726088d4019e8367244c58232\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0169"
+  },
+  {
+    "messageId": "msg-13167-v-0170",
+    "body": "{\"orderId\":\"ORD-3167-0170\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ada943545ec9d5c0cb6b768b3225c73437f52fc690c17b7025495aa28581817f\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0170"
+  },
+  {
+    "messageId": "msg-13167-v-0171",
+    "body": "{\"orderId\":\"ORD-3167-0171\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f4967b2789314c0b145324987b1799e4b407c0556a5a0c09090ac9e36449878a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0171"
+  },
+  {
+    "messageId": "msg-13167-v-0172",
+    "body": "{\"orderId\":\"ORD-3167-0172\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"61f96149d36e2f6654ff59c59eae052685d9c4a6d16ef5a02f4d327b029d83cd\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0172"
+  },
+  {
+    "messageId": "msg-13167-v-0173",
+    "body": "{\"orderId\":\"ORD-3167-0173\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b1ce5133520c8eabfa52bf6c018251cd17590f978fc1739cc8df8ca53100a750\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0173"
+  },
+  {
+    "messageId": "msg-13167-v-0174",
+    "body": "{\"orderId\":\"ORD-3167-0174\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f974ad534586217ac7dee9c2479c64604a3f07eaa082b423fb0fe72b626b349e\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0174"
+  },
+  {
+    "messageId": "msg-13167-v-0175",
+    "body": "{\"orderId\":\"ORD-3167-0175\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"facb7841117d84272072e1af30bed70f59d811b5232ca144b89b9f038c026e89\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0175"
+  },
+  {
+    "messageId": "msg-13167-v-0176",
+    "body": "{\"orderId\":\"ORD-3167-0176\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a8ccf5067aa73c986d9bfbde1029bad87c9c4002df5008d7489af1b374b69852\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0176"
+  },
+  {
+    "messageId": "msg-13167-v-0177",
+    "body": "{\"orderId\":\"ORD-3167-0177\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ecdd990833e6ebdac38c736211b7fa341265269c648917747b39884be2589142\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0177"
+  },
+  {
+    "messageId": "msg-13167-v-0178",
+    "body": "{\"orderId\":\"ORD-3167-0178\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"6d21d54bfa4606a03bb8797dc3dd5e54de85d389991132a00eac2bd696f21565\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0178"
+  },
+  {
+    "messageId": "msg-13167-v-0179",
+    "body": "{\"orderId\":\"ORD-3167-0179\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"b17c400252a898a5298b222f01bb652eeea19cbcc0f6a96f54e591a7ea96abd8\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0179"
+  },
+  {
+    "messageId": "msg-13167-v-0180",
+    "body": "{\"orderId\":\"ORD-3167-0180\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c3f7332083d72f260297874ebecc480560709e01a96e2a9c94b0d65002e8e153\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0180"
+  },
+  {
+    "messageId": "msg-13167-v-0181",
+    "body": "{\"orderId\":\"ORD-3167-0181\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"a75c635b038e5e9f693da1d66d2478238bd82ff488329978f49b0144188a9683\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0181"
+  },
+  {
+    "messageId": "msg-13167-v-0182",
+    "body": "{\"orderId\":\"ORD-3167-0182\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"bc127d90fdcb2fdce6c34c3fb7a538616c6d8528157b9621f0dee5a844faee41\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0182"
+  },
+  {
+    "messageId": "msg-13167-v-0183",
+    "body": "{\"orderId\":\"ORD-3167-0183\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2400fec4127bb578db32aa8a57d03d662e20cfc7c41af1fbeb26aafa3c2d7d95\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0183"
+  },
+  {
+    "messageId": "msg-13167-v-0184",
+    "body": "{\"orderId\":\"ORD-3167-0184\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-09\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"031603daf993509897056ac2d6b0e877417752d5b044d25d5efa06e13de9431c\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0184"
+  },
+  {
+    "messageId": "msg-13167-v-0185",
+    "body": "{\"orderId\":\"ORD-3167-0185\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-16\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"853f1c1282c1b8d899261dbaef0ddb7c6adc86d7fe29f05a7d844c412714be27\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0185"
+  },
+  {
+    "messageId": "msg-13167-v-0186",
+    "body": "{\"orderId\":\"ORD-3167-0186\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-23\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"aa03af9d4d5b6a05cd80ca09516e26420a68e51f6894419d63071d4191cf6f58\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0186"
+  },
+  {
+    "messageId": "msg-13167-v-0187",
+    "body": "{\"orderId\":\"ORD-3167-0187\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-30\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"fd5f492e277d49a2aea4bf721450bb354c91aa2de750be02debe9fa470887dce\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0187"
+  },
+  {
+    "messageId": "msg-13167-v-0188",
+    "body": "{\"orderId\":\"ORD-3167-0188\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"E-37\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"011bed2a7afa0706c21cfee80f4481f1f9cc2636c2534ddc0ba799c8f9351698\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0188"
+  },
+  {
+    "messageId": "msg-13167-v-0189",
+    "body": "{\"orderId\":\"ORD-3167-0189\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"F-04\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"deb7387c94ae0d491f5e9cb4b44e04ff9f7d27939bbb2f88c49e76268243c7a1\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0189"
+  },
+  {
+    "messageId": "msg-13167-v-0190",
+    "body": "{\"orderId\":\"ORD-3167-0190\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"G-11\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ea2eb13d9e5f779788853e44aeb58296e581043c03d3425ae00452fe2e30414a\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0190"
+  },
+  {
+    "messageId": "msg-13167-v-0191",
+    "body": "{\"orderId\":\"ORD-3167-0191\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"H-18\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9f390832a5e8153cc0beed41d4bbafa713869d0ccbdafdc5c848b02384119563\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0191"
+  },
+  {
+    "messageId": "msg-13167-v-0192",
+    "body": "{\"orderId\":\"ORD-3167-0192\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-25\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"775d2834cf2036c29d61440aff1df89580b5fa30d11715e728bfa8ab542c3111\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0192"
+  },
+  {
+    "messageId": "msg-13167-v-0193",
+    "body": "{\"orderId\":\"ORD-3167-0193\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-32\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"14b73fa67c9dec0d19da7090f34f35ce94c4df20bd5e1a55e40e40500b5b0579\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0193"
+  },
+  {
+    "messageId": "msg-13167-v-0194",
+    "body": "{\"orderId\":\"ORD-3167-0194\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-39\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"48cb90f3999529cd76745394095dd96fd86a608dc555f5437c9cdc6ff84857df\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0194"
+  },
+  {
+    "messageId": "msg-13167-v-0195",
+    "body": "{\"orderId\":\"ORD-3167-0195\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-06\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"82f83208c760a8d09c1dcc8076bde8533cbd77e95e1f4e1e1b6e90524beca053\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0195"
+  },
+  {
+    "messageId": "msg-13167-v-0196",
+    "body": "{\"orderId\":\"ORD-3167-0196\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-13\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"157cbf99b0a0e75c7409a34ca21c6ccb58573891c7712e49d2a4d9ee7f64b738\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0196"
+  },
+  {
+    "messageId": "msg-13167-v-0197",
+    "body": "{\"orderId\":\"ORD-3167-0197\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-20\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"529f91a3490334d053b8797c0b78656fa8792adb869e8613b682aa068dee5193\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0197"
+  },
+  {
+    "messageId": "msg-13167-v-0198",
+    "body": "{\"orderId\":\"ORD-3167-0198\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-27\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"53b971175b78976197b81787e9c1ea8b4cc1232cca0dcbe277f1d3773ca976f4\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0198"
+  },
+  {
+    "messageId": "msg-13167-v-0199",
+    "body": "{\"orderId\":\"ORD-3167-0199\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-34\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4d3f1ee831923d3f7c276446cd39250f574708e2c5af124ad4d9711e7ec0aad9\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0199"
+  },
+  {
+    "messageId": "msg-13167-v-0200",
+    "body": "{\"orderId\":\"ORD-3167-0200\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"2d6530e5bf945670e26ec23508d461019b7acf512dcb756efc51e28a39907eff\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0200"
+  },
+  {
+    "messageId": "msg-13167-v-0201",
+    "body": "{\"orderId\":\"ORD-3167-0201\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"4249bb4d462dc7814f4dd00a8386b0314d658ffb67e3abf84ff710845459ba9b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0201"
+  },
+  {
+    "messageId": "msg-13167-v-0202",
+    "body": "{\"orderId\":\"ORD-3167-0202\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"60413f6284dd6cbe39462249eddc681ec7f450097d30a868c17dcbc38e6955ff\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0202"
+  },
+  {
+    "messageId": "msg-13167-v-0203",
+    "body": "{\"orderId\":\"ORD-3167-0203\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"537fa13e98863f81aec6350c9cbad1a7b52cac58a4e246097a0ce50260723f0b\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0203"
+  },
+  {
+    "messageId": "msg-13167-v-0204",
+    "body": "{\"orderId\":\"ORD-3167-0204\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ffd2701e89ad55a00e285e0e8a1d6f5cbc699f5af488f44eee08c2b710bbdb98\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0204"
+  },
+  {
+    "messageId": "msg-13167-v-0205",
+    "body": "{\"orderId\":\"ORD-3167-0205\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3f3694a8acf4fc57ec7260a615c29d5688bcc23fa82d4b644f1a77537d391165\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0205"
+  },
+  {
+    "messageId": "msg-13167-v-0206",
+    "body": "{\"orderId\":\"ORD-3167-0206\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3ed97b7f88baa130404d77501e6b555768a32810d95d7bf72aa9407767b1bc90\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0206"
+  },
+  {
+    "messageId": "msg-13167-v-0207",
+    "body": "{\"orderId\":\"ORD-3167-0207\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1777dc2026259f1298acf43756e17ba7e05ec6bf347059769c05d0d6520507bd\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0207"
+  },
+  {
+    "messageId": "msg-13167-v-0208",
+    "body": "{\"orderId\":\"ORD-3167-0208\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1a6ece69c82c4a2c6ab05ed1bcf607ad98102cc6e67cf803a65754a6c7a95fd7\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0208"
+  },
+  {
+    "messageId": "msg-13167-v-0209",
+    "body": "{\"orderId\":\"ORD-3167-0209\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"9d9ffc4a7ce6d35d4cf77463b69d3b47408fd06f2389e9bb5617f756209e7323\"}",
+    "kind": "valid",
+    "orderId": "ORD-3167-0209"
+  },
+  {
+    "messageId": "msg-13167-d-0000",
+    "body": "{\"orderId\":\"ORD-3167-0000\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1745e319632b1f98318b74d98939069b2cdd6483fc5de48e52936959b181c849\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0000"
+  },
+  {
+    "messageId": "msg-13167-d-0001",
+    "body": "{\"orderId\":\"ORD-3167-0001\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"c6fe4d9da168cd9f7e182fda591e12ef48d4299b7b84b9d07dda7404415640e8\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0001"
+  },
+  {
+    "messageId": "msg-13167-d-0002",
+    "body": "{\"orderId\":\"ORD-3167-0002\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"C-15\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"d8f0aa20cb9aa129411211d451066054a775a5101957cadb7caa255c9ece818a\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0002"
+  },
+  {
+    "messageId": "msg-13167-d-0003",
+    "body": "{\"orderId\":\"ORD-3167-0003\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"D-22\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"7081cf5fc0b6574b3dfdd862d76e29d94c6dbc33eccd4ee331cc99818f3d46ce\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0003"
+  },
+  {
+    "messageId": "msg-13167-d-0004",
+    "body": "{\"orderId\":\"ORD-3167-0004\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"54bf045668cba7ad1dd529b20c8712842dfb88775b45e1748aaaa02702e88c11\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0004"
+  },
+  {
+    "messageId": "msg-13167-d-0005",
+    "body": "{\"orderId\":\"ORD-3167-0005\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"F-36\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f884df2d6a7c46327e89c9572f1a2f5f0d84c476ae9cb0bef98627bdeac43fc2\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0005"
+  },
+  {
+    "messageId": "msg-13167-d-0006",
+    "body": "{\"orderId\":\"ORD-3167-0006\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"G-03\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"5cabf045ccbd86742beb1d0bc4b7e24a28fc99b3a364b21fa48e7f69f0e6287d\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0006"
+  },
+  {
+    "messageId": "msg-13167-d-0007",
+    "body": "{\"orderId\":\"ORD-3167-0007\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"H-10\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"33478f395c66d358b041b288ffab2982fd6ffb9b74720be3ad802ff2912447df\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0007"
+  },
+  {
+    "messageId": "msg-13167-d-0008",
+    "body": "{\"orderId\":\"ORD-3167-0008\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-17\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"16bb5d2f9024e765c6bbc05b53931190c3fb9e54c907d20f4408486cb7f4933a\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0008"
+  },
+  {
+    "messageId": "msg-13167-d-0009",
+    "body": "{\"orderId\":\"ORD-3167-0009\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"B-24\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"37d812ea1568707248f03190232a609bcf48cbef05fe2f3fb49ed17311b1c44f\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0009"
+  },
+  {
+    "messageId": "msg-13167-d-0010",
+    "body": "{\"orderId\":\"ORD-3167-0010\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"C-31\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1fee971c2d7557fb8111499e18bf8f6f647aa3ebe78631c5550d731526d714fd\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0010"
+  },
+  {
+    "messageId": "msg-13167-d-0011",
+    "body": "{\"orderId\":\"ORD-3167-0011\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-38\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1aa6e89dcbb5669292ec7e6e6ba81c4ad6bb2c52b5eb500e557e6b6e07affe65\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0011"
+  },
+  {
+    "messageId": "msg-13167-d-0012",
+    "body": "{\"orderId\":\"ORD-3167-0012\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-05\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"ac1097ba22b1292f632c87b9b690086649e6755e674ad4a7beb9d15ea5932530\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0012"
+  },
+  {
+    "messageId": "msg-13167-d-0013",
+    "body": "{\"orderId\":\"ORD-3167-0013\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-12\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"67ea6857a3c5a882c0181f66490250b752054ddc1e28643fc9a5d32540d065f1\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0013"
+  },
+  {
+    "messageId": "msg-13167-d-0014",
+    "body": "{\"orderId\":\"ORD-3167-0014\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-19\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"32e3b1a58135039d61b737d9eee961acbb55100853509c7751e2e3975c207aa2\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0014"
+  },
+  {
+    "messageId": "msg-13167-d-0015",
+    "body": "{\"orderId\":\"ORD-3167-0015\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-26\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0b10a458f879c77d3c827a642eda5b96a130afe8ac26ad06b5e078d3aa467005\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0015"
+  },
+  {
+    "messageId": "msg-13167-d-0016",
+    "body": "{\"orderId\":\"ORD-3167-0016\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"seat\":\"A-33\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"f897b82e1de7ae3ed2b969dfa58ee1bbe74e6659b344013ee28089b302400cb1\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0016"
+  },
+  {
+    "messageId": "msg-13167-d-0017",
+    "body": "{\"orderId\":\"ORD-3167-0017\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"B-40\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"1d340281357602feb8fdee36297e5f458a1266d0657b0e17079bc3e74935a1f9\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0017"
+  },
+  {
+    "messageId": "msg-13167-d-0018",
+    "body": "{\"orderId\":\"ORD-3167-0018\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"C-07\",\"priceCents\":48000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"33aaca329b20f8e740a6a3236105e4fe3d86f833be8ca8a949d0193c55a19d48\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0018"
+  },
+  {
+    "messageId": "msg-13167-d-0019",
+    "body": "{\"orderId\":\"ORD-3167-0019\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"D-14\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"3a96ead79cb863481b31ea1d0e4b18a7977026abff5f48bd128a1411563b4063\"}",
+    "kind": "duplicate",
+    "orderId": "ORD-3167-0019"
+  },
+  {
+    "messageId": "msg-13167-m-0000",
+    "body": "{\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"A-01\",\"priceCents\":18000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"84349369d59654f8c1e6452928ed32a3ee2acc2cef31f421107f8587cb3662c2\"}",
+    "kind": "missing_fields",
+    "orderId": "ORD-3167-bad-0000"
+  },
+  {
+    "messageId": "msg-13167-m-0001",
+    "body": "{\"orderId\":\"ORD-3167-bad-0001\",\"eventName\":\"南墙\",\"seat\":\"B-08\",\"priceCents\":28000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"0245a7ce056399bae88e3afb97deee0bfb8ca2042aeb95e988943fd7904b594d\"}",
+    "kind": "missing_fields",
+    "orderId": "ORD-3167-bad-0001"
+  },
+  {
+    "messageId": "msg-13167-m-0002",
+    "body": "{\"orderId\":\"ORD-3167-bad-0002\",\"eventId\":\"EVT-3167-04\",\"eventName\":\"渡口\",\"priceCents\":38000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\",\"signature\":\"710c3fdb3653343b2bf3daae2937486fed96f3927597c261c7cbf10337dd9a78\"}",
+    "kind": "missing_fields",
+    "orderId": "ORD-3167-bad-0002"
+  },
+  {
+    "messageId": "msg-13167-m-0003",
+    "body": "{\"orderId\":\"ORD-3167-bad-0003\",\"eventId\":\"EVT-3167-05\",\"eventName\":\"旧时月\",\"seat\":\"D-22\",\"priceCents\":48000,\"signature\":\"06747758f771d168a7fb10a410d3975ac4d2520c237da0485e8628b60a8b82f5\"}",
+    "kind": "missing_fields",
+    "orderId": "ORD-3167-bad-0003"
+  },
+  {
+    "messageId": "msg-13167-m-0004",
+    "body": "{\"orderId\":\"ORD-3167-bad-0004\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-29\",\"priceCents\":58000,\"expiresAt\":\"2026-12-02T12:00:00.000Z\"}",
+    "kind": "missing_fields",
+    "orderId": "ORD-3167-bad-0004"
+  },
+  {
+    "messageId": "msg-13167-m-0005",
+    "body": "{not-json-5",
+    "kind": "invalid_json",
+    "orderId": "ORD-3167-bad-0005"
+  },
+  {
+    "messageId": "msg-13167-x-0000",
+    "body": "{\"orderId\":\"ORD-3167-exp-0000\",\"eventId\":\"EVT-3167-00\",\"eventName\":\"梨花渡\",\"seat\":\"E-21\",\"priceCents\":18000,\"expiresAt\":\"2026-12-01T11:00:00.000Z\",\"signature\":\"7fdecf45baae81c651cea3c49be8aba5597f66bcdb3efe53009eb8abd087b892\"}",
+    "kind": "expired",
+    "orderId": "ORD-3167-exp-0000"
+  },
+  {
+    "messageId": "msg-13167-x-0001",
+    "body": "{\"orderId\":\"ORD-3167-exp-0001\",\"eventId\":\"EVT-3167-01\",\"eventName\":\"长夜灯\",\"seat\":\"F-28\",\"priceCents\":28000,\"expiresAt\":\"2026-12-01T10:00:00.000Z\",\"signature\":\"173914b132cfcc628779c36abd086dc95c0a3a52be978bcfbcbb5faa3381d0e6\"}",
+    "kind": "expired",
+    "orderId": "ORD-3167-exp-0001"
+  },
+  {
+    "messageId": "msg-13167-x-0002",
+    "body": "{\"orderId\":\"ORD-3167-exp-0002\",\"eventId\":\"EVT-3167-02\",\"eventName\":\"雪落长安\",\"seat\":\"G-35\",\"priceCents\":38000,\"expiresAt\":\"2026-12-01T09:00:00.000Z\",\"signature\":\"d1fbd84384eadc4468b5e49ca99554d8ab9d71c0ab92d945a36b17d83b842345\"}",
+    "kind": "expired",
+    "orderId": "ORD-3167-exp-0002"
+  },
+  {
+    "messageId": "msg-13167-x-0003",
+    "body": "{\"orderId\":\"ORD-3167-exp-0003\",\"eventId\":\"EVT-3167-03\",\"eventName\":\"南墙\",\"seat\":\"H-02\",\"priceCents\":48000,\"expiresAt\":\"2026-12-01T08:00:00.000Z\",\"signature\":\"ed941e383b06a7880ec03e776d9e841c71814a052c3822271a414a0514a989bc\"}",
+    "kind": "expired",
+    "orderId": "ORD-3167-exp-0003"
+  }
+]
