@@ -128,10 +128,10 @@ def main():
     legacy = build_legacy(args.seed, clock)
     out = os.path.abspath(args.out)
     os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, "events.json"), "w", encoding="utf-8") as handle:
+    with open(os.path.join(out, "events.json"), "w", encoding="utf-8", newline="\n") as handle:
         json.dump(events, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
-    with open(os.path.join(out, "legacy-tickets.json"), "w", encoding="utf-8") as handle:
+    with open(os.path.join(out, "legacy-tickets.json"), "w", encoding="utf-8", newline="\n") as handle:
         json.dump(legacy, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
     manifest = {
@@ -147,7 +147,7 @@ def main():
         "legacyTickets": len(legacy),
         "note": "All data is synthetic; signingSecret is a local test value and not a real credential.",
     }
-    with open(os.path.join(out, "manifest.json"), "w", encoding="utf-8") as handle:
+    with open(os.path.join(out, "manifest.json"), "w", encoding="utf-8", newline="\n") as handle:
         json.dump(manifest, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
     print("SEED_GENERATED events=%d legacy=%d seed=%d" % (len(events), len(legacy), args.seed))

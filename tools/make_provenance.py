@@ -74,7 +74,7 @@ def main():
         origin, license_name = origin_and_license(rel)
         lines.append("| `%s` | `%s` | %s | %s |" % (rel, sha256(rel), origin, license_name))
     lines += ["", "Total files listed: %d (PROVENANCE.md itself excluded)." % len(files), ""]
-    (ROOT / "PROVENANCE.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "PROVENANCE.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print("PROVENANCE_WRITTEN files=%d" % len(files))
 
 

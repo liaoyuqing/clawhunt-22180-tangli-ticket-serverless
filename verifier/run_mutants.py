@@ -133,7 +133,7 @@ def main():
     output["controls_ok"] = controls_ok
     out_path = ROOT / "verification" / "mutation.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     for item in output["mutants"]:
         print("MUTANT %-28s rc=%d killed=%s failed=%s" % (item["name"], item["rc"], item["killed"], ",".join(item["failed_checks"][:4])))
     for name, item in output["controls"].items():

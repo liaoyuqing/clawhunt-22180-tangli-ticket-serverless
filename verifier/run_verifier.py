@@ -341,7 +341,7 @@ def main():
     if args.json:
         out_file = Path(args.json)
         out_file.parent.mkdir(parents=True, exist_ok=True)
-        out_file.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        out_file.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     if verdict == "PASS":
         print("VERIFIER_OK checks=%d fixtures=%s" % (len(checks), ",".join(selected)))
         return 0

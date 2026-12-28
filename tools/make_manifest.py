@@ -84,7 +84,7 @@ def main():
         "- `PROVENANCE.md`, `LICENSE`, `README.md` — source, license and entry documentation.",
         "",
     ]
-    (ROOT / "MANIFEST.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "MANIFEST.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print("MANIFEST_WRITTEN files=%d bytes=%d" % (len(files), total_bytes))
 
 

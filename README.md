@@ -24,6 +24,7 @@
 - Node.js **>= 22.13**（构建脚本使用内置 `node:module.stripTypeScriptTypes`；实测 Node 22.22.2）。运行时产物是纯 ESM JS。
 - Python 3.8+（实测 3.11.9）用于 verifier 与检查脚本；不需要 pip install：PyYAML 已纯 Python vendored 在 `verifier/vendor/yaml/`。
 - 无需联网、无需 AWS 账号、无需 Docker、无 npm install；唯一 JS 依赖 js-yaml 4.1.0 已 vendored。
+- 仓库根 `.gitattributes` 固定 `* text=auto eol=lf`：默认 Windows（`core.autocrlf=true`）全新 clone 仍检出 LF，`PROVENANCE.md` 的逐文件字节哈希可直接复核。
 
 ## 快速开始
 

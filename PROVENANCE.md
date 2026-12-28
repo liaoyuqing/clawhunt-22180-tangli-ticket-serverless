@@ -24,10 +24,11 @@ production data, real credentials, personal data or third-party content is inclu
 
 | Path | SHA-256 | Origin | License |
 | --- | --- | --- | --- |
+| `.gitattributes` | `d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c` | Kestrel Works, original code | MIT |
 | `.gitignore` | `30aa39b947130cd9513bb9a24470fe87959263f6fb3061ac0e26f3d92abb1464` | Kestrel Works, original code | MIT |
 | `LICENSE` | `f57da4a30158e2cdb016372833bf6c1523166599aee15d7f4a55dda900c52eef` | license text | included license notice |
-| `MANIFEST.md` | `d66c42f92797cbe86b9929f9b279d6da075b60ff9bab4498a1b76a85f9824944` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `README.md` | `5adb81cc30be9c87cb5615b96defd874f5588cb7401ba69ecdee07908a324f8a` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
+| `MANIFEST.md` | `da22246a459455d4a469c719071ba2f5fcdf4238ecbce98815f830df8b480437` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
+| `README.md` | `7ca7ac523ac1b29d09ccd77042b32ef6bc1e75d2cc6cf4d057e6ca4671c0188f` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `alternatives/alt_b/workspace/.gitignore` | `39242bb25eafe998829530dd6fbe18f0b890b9e6ffa5b7ae26de01af6fdee3ef` | Kestrel Works, original code | MIT |
 | `alternatives/alt_b/workspace/README.md` | `97892760bfc6d35f1c715f5bf0abe0bd64171cd7be51860661a5b613dec11dac` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `alternatives/alt_b/workspace/baseline/TicketApiFunction/handler.js` | `62baa9c9f6a8779806bdb7704181124071bcddb767741e9416dea4075fc7600f` | Kestrel Works, original code | MIT |
@@ -43,9 +44,9 @@ production data, real credentials, personal data or third-party content is inclu
 | `alternatives/alt_b/workspace/scripts/runner.mjs` | `2edb5019e085b461f69c713f77868b5444770e05184cf05045c3a9a2281dcc6b` | Kestrel Works, original code | MIT |
 | `alternatives/alt_b/workspace/scripts/seed.mjs` | `8be720f58a53f030b13651525017854fda2b4a7e14cc248b093066196c6fb195` | Kestrel Works, original code | MIT |
 | `alternatives/alt_b/workspace/scripts/smoke.mjs` | `655986827e4e69d48768c3338ad16ea60a9b1d2e88544b172a1a50908fa10d49` | Kestrel Works, original code | MIT |
-| `alternatives/alt_b/workspace/seed/events.json` | `85af0387d75238fbfb5ec7a2ada379d2bb2d6dc59e1bddfaa62fe842c82a3c09` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `alternatives/alt_b/workspace/seed/legacy-tickets.json` | `667b27e145602cb1e9e9a5d6ca77f3787c5c79dd361b929a2a7e2d9eac1657b0` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `alternatives/alt_b/workspace/seed/manifest.json` | `06bf1f9cb943dd886b7338e9c1cf95d4a54c62c962ee2546d7cf6ba291611092` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `alternatives/alt_b/workspace/seed/events.json` | `5e5885747bc84c668d21f71d9ff8b564a9612425e267d5d03d8c2ce3c8dff6a7` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `alternatives/alt_b/workspace/seed/legacy-tickets.json` | `0b893e478ce359cdf3cf3d8e078d81e3299f9fff6c45be8c0e6662ddb8e5d987` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `alternatives/alt_b/workspace/seed/manifest.json` | `1b3af0f2a3e65182f7309ac3970388fe928700b9cce72278b6ad43a5303259e5` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `alternatives/alt_b/workspace/sim/stack.mjs` | `42b1ab4892f60b834eeb676277ef069a7329ad9d1802c1cfc758aa111c05c7cf` | Kestrel Works, original code | MIT |
 | `alternatives/alt_b/workspace/ticket-api/dist/handler.js` | `2ec1b14952a451d07024d3b184c41149817fde7edf25180bb9be44926ea9d74c` | Kestrel Works, original code | MIT |
 | `alternatives/alt_b/workspace/ticket-api/package.json` | `fd49573312d91e34a057a611ad1fbe8501353ab1c94beaf1390e8b999863ccc9` | Kestrel Works, synthetic generated data | CC BY 4.0 |
@@ -83,9 +84,9 @@ production data, real credentials, personal data or third-party content is inclu
 | `solution/workspace/scripts/runner.mjs` | `2edb5019e085b461f69c713f77868b5444770e05184cf05045c3a9a2281dcc6b` | Kestrel Works, original code | MIT |
 | `solution/workspace/scripts/seed.mjs` | `8be720f58a53f030b13651525017854fda2b4a7e14cc248b093066196c6fb195` | Kestrel Works, original code | MIT |
 | `solution/workspace/scripts/smoke.mjs` | `655986827e4e69d48768c3338ad16ea60a9b1d2e88544b172a1a50908fa10d49` | Kestrel Works, original code | MIT |
-| `solution/workspace/seed/events.json` | `85af0387d75238fbfb5ec7a2ada379d2bb2d6dc59e1bddfaa62fe842c82a3c09` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `solution/workspace/seed/legacy-tickets.json` | `667b27e145602cb1e9e9a5d6ca77f3787c5c79dd361b929a2a7e2d9eac1657b0` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `solution/workspace/seed/manifest.json` | `06bf1f9cb943dd886b7338e9c1cf95d4a54c62c962ee2546d7cf6ba291611092` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `solution/workspace/seed/events.json` | `5e5885747bc84c668d21f71d9ff8b564a9612425e267d5d03d8c2ce3c8dff6a7` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `solution/workspace/seed/legacy-tickets.json` | `0b893e478ce359cdf3cf3d8e078d81e3299f9fff6c45be8c0e6662ddb8e5d987` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `solution/workspace/seed/manifest.json` | `1b3af0f2a3e65182f7309ac3970388fe928700b9cce72278b6ad43a5303259e5` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `solution/workspace/sim/stack.mjs` | `42b1ab4892f60b834eeb676277ef069a7329ad9d1802c1cfc758aa111c05c7cf` | Kestrel Works, original code | MIT |
 | `solution/workspace/ticket-api/dist/handler.js` | `491a804d4ce36cd409ecd2fda7e54b3e94c8e8b1a99df49ae2fb2c3a742672d4` | Kestrel Works, original code | MIT |
 | `solution/workspace/ticket-api/package.json` | `fd49573312d91e34a057a611ad1fbe8501353ab1c94beaf1390e8b999863ccc9` | Kestrel Works, synthetic generated data | CC BY 4.0 |
@@ -98,41 +99,41 @@ production data, real credentials, personal data or third-party content is inclu
 | `solution/workspace/ticket-issuer/src/handler.ts` | `172ad38dfa4f78720967ef56e251cb9023a62aec3b990f78e03556c44ef0c2af` | Kestrel Works, original code | MIT |
 | `solution/workspace/vendor/js-yaml.LICENSE` | `a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550` | license text | included license notice |
 | `solution/workspace/vendor/js-yaml.mjs` | `16f210b939b359b6ec8dde581eb62c157185711dc7b719b33779c43db5c31a91` | Kestrel Works, original code | MIT |
-| `tools/check_package.py` | `6d8a7409bd6c7ee6807546739794729068c6c2b332ae7879f8aa085e3f451810` | Kestrel Works, original code | MIT |
+| `tools/check_package.py` | `474e33b3d502c41aef6e1afabdcb3ab907485ea6902a8a7b87d47ecea4c46bd9` | Kestrel Works, original code | MIT |
 | `tools/check_provenance.py` | `d3bc7f1ca1bfb158f2396162733e6d63e4434849bf37747205401b18965fcb9a` | Kestrel Works, original code | MIT |
-| `tools/gen_orders.py` | `eb74fb8b6d3eab87aff6c39cd7b02463d7ef6efb36fc37670146e22651b9041a` | Kestrel Works, original code | MIT |
-| `tools/make_manifest.py` | `39053e8d1e609b29a4357c4167671956e6e2038029259f59d76ded07dc1d7c58` | Kestrel Works, original code | MIT |
-| `tools/make_patch.py` | `5c421449157bafd4ec402b9fbc2e428e892a4c350bc10eb1033667809babf910` | Kestrel Works, original code | MIT |
-| `tools/make_provenance.py` | `41c7055ed7aa7ed41bff764e9cc3378b8a0419de84107dc48de8fe61efae9121` | Kestrel Works, original code | MIT |
+| `tools/gen_orders.py` | `32eacb4aa375ace1698c85ee42dc06f1b374f259ac7f34718911e9a196940839` | Kestrel Works, original code | MIT |
+| `tools/make_manifest.py` | `0e9719127bc7e14da8b65d1325ae6f7b4b90fc72f515929816c0455f37456ecf` | Kestrel Works, original code | MIT |
+| `tools/make_patch.py` | `519a4dce94bebf22cc84ff977b112919d7586f428c68c914fb786750cc086c62` | Kestrel Works, original code | MIT |
+| `tools/make_provenance.py` | `2456a1e9efbc5fa67165f528313269edd9b2315e601cc5b063d38f56b37f1a1f` | Kestrel Works, original code | MIT |
 | `verification/clean-run.log` | `43f2340761fb7914e3a9fc6acac544fb746d3e044d404fc90c2f1441df80592a` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verification/initial-repro.log` | `2975bc69c1ea27602080beead54d9d34a05619eab57c5dd36db4ad723f757aae` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `verification/mutation.json` | `83e24b0678c159772dc6c675dca1eb3034c673f394e269cb43c87e668638a892` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verification/mutation.json` | `936959d4de337fd50cd0e96723c9cc0cfb7ee6c01ce97f2f0f0879457a62a0e8` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `verification/mutation.log` | `172b4469360689d02954d4a6e54866aa3e731c9f7b69659b22236f8f1a355e74` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `verification/package.log` | `486e57cb6290371355719454b0059da93edb6711129f6dcceb787106e1b7af32` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
+| `verification/package.log` | `2f764520b51d1131dd8e7f6c0d8d3faa6c7e389686de8860ba1a8135fa1441f0` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verification/repro-1.log` | `b2de67c3c082eba27326e57ba28d450257a936ae7bea6a36b0e9715b23d04fc0` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verification/repro-2.log` | `b2de67c3c082eba27326e57ba28d450257a936ae7bea6a36b0e9715b23d04fc0` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verification/repro-hash.txt` | `0e39e37ecfb573274931bcf204bf6fdc3935540de643b87754a1b45461bc9261` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `verification/verifier-alt-b.json` | `3b725ea0c4ef51482c79ae67a26e77be9f6b10912806abe1435426ccf5c67a07` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verification/verifier-alt-b.json` | `9214557ea300087d27375ae1d77036e5d089599347045b4bf847110fe931ad8b` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `verification/verifier-alt-b.log` | `06e96a551cd16dc776f2a831ffaca1db6779ecf0b3c6961ee0e7890dc6e71a9b` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `verification/verifier-clean.json` | `d809fe3bc530872b324e4c4f762eb906e480d35a00e1e22c0e15139c93ae65aa` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `verification/verifier-initial.json` | `83cb715171eb452a7874f49531fd6b213b64749b1c86473e182b1933c95d8202` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verification/verifier-clean.json` | `6e38d13bed3913503ef47c203f9965974d8286f2bf066de72a96fc41128761c1` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verification/verifier-initial.json` | `3cc6a28c9d7a5ea8a656bfa54af63ace9d3da4d9ebd21c572b631c06804047ce` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `verification/verifier-initial.log` | `5746db549c6f935b524fdec5796eedce27a78cae1deaf0a4812715a77c6d7b68` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
-| `verification/verifier.json` | `0c06f879483e855c138c8d87df66dafacb1fa95bfb10b6e709603f2e2937459c` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verification/verifier.json` | `be28d379db3cb0a614933bb50819646d892a64c62af52d569240864d5fd1996f` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `verification/verifier.log` | `06e96a551cd16dc776f2a831ffaca1db6779ecf0b3c6961ee0e7890dc6e71a9b` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verifier/README.md` | `de311874c05ec9515e2250d3cb409ba7b327938b60591f85d07aac362b8af53c` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verifier/REVIEW.md` | `538e20ff26fb8865928d0292a94db273b3427c95963e2a98ef48038caecfd92c` | Kestrel Works, original (documentation/data) | CC BY 4.0 |
 | `verifier/fixtures.py` | `f4ce12da144b4b7d90486c56d2f44a59667f819b00c7be6a894612e60172cad0` | Kestrel Works, original code | MIT |
 | `verifier/harness/frozen/TicketApiFunction/handler.js` | `62baa9c9f6a8779806bdb7704181124071bcddb767741e9416dea4075fc7600f` | Kestrel Works, original code | MIT |
 | `verifier/harness/frozen/TicketIssuerFunction/handler.js` | `47509da92c484705841f1d714852d7ed0caf145e6d6b0cbe0c4ba17d326baacd` | Kestrel Works, original code | MIT |
-| `verifier/harness/frozen/package.json` | `e2e858507bb7d46eae71cde3bbc7bb8c8f49c04d33a35addca7c73cec83e9d5c` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `verifier/harness/frozen/package.json` | `ffc4c86fbe9c9cd99469744942690df04425bcc670a9f370900b681594fb61de` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `verifier/harness/frozen/ticket-core/aws-lite.js` | `7c53e6b5ced303f4048d2d375d4f8c71b7afa0c9a2b26c607ddde8eaf64f4ef8` | Kestrel Works, original code | MIT |
 | `verifier/harness/run.mjs` | `66f71f54d74aa0068c9a8e08b10571aa3259f161936ab4b352d1b5865ea6bf7c` | Kestrel Works, original code | MIT |
 | `verifier/harness/runner.mjs` | `2edb5019e085b461f69c713f77868b5444770e05184cf05045c3a9a2281dcc6b` | Kestrel Works, original code | MIT |
 | `verifier/harness/stack.mjs` | `42b1ab4892f60b834eeb676277ef069a7329ad9d1802c1cfc758aa111c05c7cf` | Kestrel Works, original code | MIT |
 | `verifier/run.sh` | `a0e8c9b27b5f81b6f1e1bdcfc40b44148a6b6077c4c389bca8789d40645bfa91` | Kestrel Works, original code | MIT |
-| `verifier/run_mutants.py` | `70acd2a327e316ffbe28f2b1078609cd427f985f2320c4dad7997fb2ffd98c58` | Kestrel Works, original code | MIT |
+| `verifier/run_mutants.py` | `38ae1a7b7a3a98b83f7e4fe9405437b2429cab6fd1a105e622559072fd0489c1` | Kestrel Works, original code | MIT |
 | `verifier/run_mutants.sh` | `d4e99de26c58a49c7ad7a343b2055b215fbc22ada7e99d3a52cff1de5079cf91` | Kestrel Works, original code | MIT |
-| `verifier/run_verifier.py` | `548687d49ce2a9a3d84af0b38df365516bf00a2abe17f2448b5cc108e14506b6` | Kestrel Works, original code | MIT |
+| `verifier/run_verifier.py` | `e0f03bd46d8b2e246cac1168ed96d57de5472d121e3ee8313b756287d3f29dd1` | Kestrel Works, original code | MIT |
 | `verifier/vendor/PyYAML.LICENSE` | `8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4` | license text | included license notice |
 | `verifier/vendor/js-yaml.LICENSE` | `a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550` | license text | included license notice |
 | `verifier/vendor/js-yaml.mjs` | `16f210b939b359b6ec8dde581eb62c157185711dc7b719b33779c43db5c31a91` | third-party: js-yaml 4.1.0 (MIT) vendored | MIT (see js-yaml.LICENSE) |
@@ -168,9 +169,9 @@ production data, real credentials, personal data or third-party content is inclu
 | `workspace/scripts/runner.mjs` | `2edb5019e085b461f69c713f77868b5444770e05184cf05045c3a9a2281dcc6b` | Kestrel Works, original code | MIT |
 | `workspace/scripts/seed.mjs` | `8be720f58a53f030b13651525017854fda2b4a7e14cc248b093066196c6fb195` | Kestrel Works, original code | MIT |
 | `workspace/scripts/smoke.mjs` | `655986827e4e69d48768c3338ad16ea60a9b1d2e88544b172a1a50908fa10d49` | Kestrel Works, original code | MIT |
-| `workspace/seed/events.json` | `85af0387d75238fbfb5ec7a2ada379d2bb2d6dc59e1bddfaa62fe842c82a3c09` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `workspace/seed/legacy-tickets.json` | `667b27e145602cb1e9e9a5d6ca77f3787c5c79dd361b929a2a7e2d9eac1657b0` | Kestrel Works, synthetic generated data | CC BY 4.0 |
-| `workspace/seed/manifest.json` | `06bf1f9cb943dd886b7338e9c1cf95d4a54c62c962ee2546d7cf6ba291611092` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `workspace/seed/events.json` | `5e5885747bc84c668d21f71d9ff8b564a9612425e267d5d03d8c2ce3c8dff6a7` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `workspace/seed/legacy-tickets.json` | `0b893e478ce359cdf3cf3d8e078d81e3299f9fff6c45be8c0e6662ddb8e5d987` | Kestrel Works, synthetic generated data | CC BY 4.0 |
+| `workspace/seed/manifest.json` | `1b3af0f2a3e65182f7309ac3970388fe928700b9cce72278b6ad43a5303259e5` | Kestrel Works, synthetic generated data | CC BY 4.0 |
 | `workspace/sim/stack.mjs` | `42b1ab4892f60b834eeb676277ef069a7329ad9d1802c1cfc758aa111c05c7cf` | Kestrel Works, original code | MIT |
 | `workspace/ticket-api/dist/handler.js` | `491a804d4ce36cd409ecd2fda7e54b3e94c8e8b1a99df49ae2fb2c3a742672d4` | Kestrel Works, original code | MIT |
 | `workspace/ticket-api/package.json` | `fd49573312d91e34a057a611ad1fbe8501353ab1c94beaf1390e8b999863ccc9` | Kestrel Works, synthetic generated data | CC BY 4.0 |
@@ -184,4 +185,4 @@ production data, real credentials, personal data or third-party content is inclu
 | `workspace/vendor/js-yaml.LICENSE` | `a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550` | license text | included license notice |
 | `workspace/vendor/js-yaml.mjs` | `16f210b939b359b6ec8dde581eb62c157185711dc7b719b33779c43db5c31a91` | third-party: js-yaml 4.1.0 (MIT) vendored | MIT (see js-yaml.LICENSE) |
 
-Total files listed: 159 (PROVENANCE.md itself excluded).
+Total files listed: 160 (PROVENANCE.md itself excluded).

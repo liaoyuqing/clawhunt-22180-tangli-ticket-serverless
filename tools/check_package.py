@@ -23,7 +23,7 @@ REQUIRED = [
     "verifier/harness/frozen/TicketApiFunction/handler.js", "verifier/harness/frozen/TicketIssuerFunction/handler.js",
     "verifier/REVIEW.md", "alternatives/alt_b/workspace/ticket-issuer/src/handler.ts",
     "tools/gen_orders.py", "tools/check_package.py", "tools/check_provenance.py",
-    "README.md", "PROVENANCE.md", "MANIFEST.md", "LICENSE",
+    "README.md", "PROVENANCE.md", "MANIFEST.md", "LICENSE", ".gitattributes",
 ]
 SKIP_DIRS = {".stack", "__pycache__", "node_modules", ".git"}
 

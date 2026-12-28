@@ -39,7 +39,7 @@ def main():
         if chunk:
             lines.append(chunk)
     out = ROOT / "solution" / "reference.patch"
-    out.write_text("".join(lines), encoding="utf-8")
+    out.write_text("".join(lines), encoding="utf-8", newline="\n")
     changed = [rel for rel in sorted(set(left) | set(right)) if left.get(rel) != right.get(rel)]
     print("PATCH_WRITTEN changed=%d bytes=%d" % (len(changed), out.stat().st_size))
     for rel in changed:
